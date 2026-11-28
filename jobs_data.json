@@ -1,5 +1,23 @@
 [
   {
+    "title": "Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4495386434",
+    "source": "LinkedIn",
+    "found_at": "2026-11-28T23:28:16.711632"
+  },
+  {
+    "title": "Canva AI video Designer Internship",
+    "company": "Dataviv Media Network",
+    "location": "MH, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=03989eac7892a8cd",
+    "source": "Indeed India",
+    "found_at": "2026-11-28T23:27:45.777876"
+  },
+  {
     "title": "Machine Learning",
     "company": "TalentConnect",
     "location": "India",
@@ -1780,23 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4489088717",
     "source": "LinkedIn",
     "found_at": "2026-11-12T23:20:56.465391"
-  },
-  {
-    "title": "AI/ML Intern (Generative AI, Agentic AI & Machine Learning)",
-    "company": "Estroc",
-    "location": "DL, India",
-    "experience": "0-1 Years",
-    "url": "https://in.indeed.com/viewjob?jk=fa05d8e1bd4c8f62",
-    "source": "Indeed India",
-    "found_at": "2026-11-12T23:20:14.792766"
-  },
-  {
-    "title": "Data Scientist - AI Ops",
-    "company": "Wolters Kluwer",
-    "location": "Pune/Pimpri-Chinchwad Area",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4489272235",
-    "source": "LinkedIn",
-    "found_at": "2026-11-12T17:27:01.357831"
   }
 ]
