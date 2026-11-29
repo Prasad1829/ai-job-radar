@@ -1,5 +1,14 @@
 [
   {
+    "title": "Data Science Intern",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4496044171",
+    "source": "LinkedIn",
+    "found_at": "2026-11-29T06:21:14.261387"
+  },
+  {
     "title": "Data Scientist",
     "company": "JobSPhere",
     "location": "India",
@@ -1789,14 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=e0ce2c41c343d04e",
     "source": "Indeed India",
     "found_at": "2026-11-13T05:42:47.955129"
-  },
-  {
-    "title": "Junior Data Scientist",
-    "company": "Humanli.Ai",
-    "location": "Jaipur, Rajasthan, India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4489088717",
-    "source": "LinkedIn",
-    "found_at": "2026-11-12T23:20:56.465391"
   }
 ]
