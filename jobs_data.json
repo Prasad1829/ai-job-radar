@@ -1,5 +1,95 @@
 [
   {
+    "title": "Computer Vision Engineer",
+    "company": "HuntingCube",
+    "location": "Chandigarh, Chandigarh, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4497032939",
+    "source": "LinkedIn",
+    "found_at": "2026-12-02T13:05:26.135283"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4496903755",
+    "source": "LinkedIn",
+    "found_at": "2026-12-02T13:04:43.772579"
+  },
+  {
+    "title": "Data Science Intern",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4497640620",
+    "source": "LinkedIn",
+    "found_at": "2026-12-02T13:04:43.772383"
+  },
+  {
+    "title": "Trainee Data Scientist",
+    "company": "Equifax",
+    "location": "Mumbai Metropolitan Region",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4496913562",
+    "source": "LinkedIn",
+    "found_at": "2026-12-02T13:04:43.772197"
+  },
+  {
+    "title": "Python & AI Trainer",
+    "company": "Ryan Code Labs",
+    "location": "Dehradun, Uttarakhand, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4496918393",
+    "source": "LinkedIn",
+    "found_at": "2026-12-02T13:04:14.914714"
+  },
+  {
+    "title": "Associate - AI & Valuation Automation",
+    "company": "Weaver India",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "0-2 Years",
+    "url": "https://www.linkedin.com/jobs/view/4495179449",
+    "source": "LinkedIn",
+    "found_at": "2026-12-02T13:03:53.897288"
+  },
+  {
+    "title": "Machine Learning",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4497647239",
+    "source": "LinkedIn",
+    "found_at": "2026-12-02T13:03:53.895862"
+  },
+  {
+    "title": "Digital Marketing Intern",
+    "company": "Konsilience",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=7611d9d0a8822a77",
+    "source": "Indeed India",
+    "found_at": "2026-12-02T13:02:56.928924"
+  },
+  {
+    "title": "AI Engineer",
+    "company": "Bizupon",
+    "location": "UP, India",
+    "experience": "0-1 Years",
+    "url": "https://in.indeed.com/viewjob?jk=73244220b2533ab0",
+    "source": "Indeed India",
+    "found_at": "2026-12-02T13:02:56.928534"
+  },
+  {
+    "title": "Python Developer Intern \u2013 AI / Generative AI",
+    "company": "EvolutionCo Digital & Interactive Consultancy Pvt. Ltd",
+    "location": "MH, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=a03719f014124b52",
+    "source": "Indeed India",
+    "found_at": "2026-12-02T13:02:56.928306"
+  },
+  {
     "title": "Data Engineer",
     "company": "Cisco",
     "location": "Greater Hyderabad Area",
@@ -1708,95 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4491246883",
     "source": "LinkedIn",
     "found_at": "2026-11-15T18:38:21.410034"
-  },
-  {
-    "title": "Eng, Artificial Intelligence",
-    "company": "KLA",
-    "location": "Chennai, Tamil Nadu, India",
-    "experience": "0 Years",
-    "url": "https://www.linkedin.com/jobs/view/4427334560",
-    "source": "LinkedIn",
-    "found_at": "2026-11-15T18:38:21.409623"
-  },
-  {
-    "title": "Prompt Engineer",
-    "company": "Ayantrix Solutions",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=55a07bf9d5e21177",
-    "source": "Indeed India",
-    "found_at": "2026-11-15T18:37:26.314955"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Devryxa",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4491221207",
-    "source": "LinkedIn",
-    "found_at": "2026-11-15T10:31:53.949755"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Dexter's Tech",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4491211565",
-    "source": "LinkedIn",
-    "found_at": "2026-11-15T10:31:53.949705"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Dexter's Tech",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4491072517",
-    "source": "LinkedIn",
-    "found_at": "2026-11-15T00:53:39.315039"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Devryxa",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4491079155",
-    "source": "LinkedIn",
-    "found_at": "2026-11-14T19:49:26.695790"
-  },
-  {
-    "title": "Full-Stack Python Developer (FastAPI + React + Automation) \u2013 GST SaaS Platform",
-    "company": "NYLUN GLOBAL PRIVATE LIMITED",
-    "location": "TS, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=29cbd297a35786bf",
-    "source": "Indeed India",
-    "found_at": "2026-11-14T19:48:01.462572"
-  },
-  {
-    "title": "Full Stack AI Engineering Intern",
-    "company": "Branvidia",
-    "location": "KA, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=486ce0b0558655ca",
-    "source": "Indeed India",
-    "found_at": "2026-11-14T19:47:56.934299"
-  },
-  {
-    "title": "Junior Data Scientist",
-    "company": "Hanumant Technology Pvt. Ltd.",
-    "location": "UP, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=1bf3808cbf384e6a",
-    "source": "Indeed India",
-    "found_at": "2026-11-14T19:47:54.590259"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Dexter's Tech",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4491056975",
-    "source": "LinkedIn",
-    "found_at": "2026-11-14T13:12:48.236379"
   }
 ]
