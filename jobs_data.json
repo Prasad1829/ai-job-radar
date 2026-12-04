@@ -1,5 +1,41 @@
 [
   {
+    "title": "Python Developer - Fresher",
+    "company": "Shashwath Solution",
+    "location": "Pune, India",
+    "experience": "0-1 Years",
+    "url": "https://www.naukri.com/job-listings-python-developer-fresher-shashwath-solution-pune-0-to-1-years-041226926167",
+    "source": "Naukri",
+    "found_at": "2026-12-04T20:29:56.686145"
+  },
+  {
+    "title": "Python Developer Fresher",
+    "company": "Shashwath Solution",
+    "location": "Pune, India",
+    "experience": "Fresher",
+    "url": "https://www.naukri.com/job-listings-python-developer-fresher-shashwath-solution-pune-3-to-4-years-041226926480",
+    "source": "Naukri",
+    "found_at": "2026-12-04T20:29:56.686074"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "ACADEMY TECH",
+    "location": "MP, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=8ad5c3201eb66b2b",
+    "source": "Indeed India",
+    "found_at": "2026-12-04T20:29:35.729419"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Sri Gajanan E-slates Private Limited",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=fda6b75d22eea8f4",
+    "source": "Indeed India",
+    "found_at": "2026-12-04T20:29:35.729147"
+  },
+  {
     "title": "Machine Learning",
     "company": "TalentConnect",
     "location": "India",
@@ -1762,41 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=91f7e9d0f4ab79e5",
     "source": "Indeed India",
     "found_at": "2026-11-17T07:07:56.384391"
-  },
-  {
-    "title": "AI/ML Intern",
-    "company": "ES EthicSecur SofTec Private Limited",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=ade2122eb9a1b93f",
-    "source": "Indeed India",
-    "found_at": "2026-11-17T07:07:56.384148"
-  },
-  {
-    "title": "AI Engineer Intern",
-    "company": "Plearun",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4491206894",
-    "source": "LinkedIn",
-    "found_at": "2026-11-16T21:48:35.334954"
-  },
-  {
-    "title": "MACHINE LEARNING ENGINEER INTERN",
-    "company": "HighKernel",
-    "location": "Bhopal, Madhya Pradesh, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4489760356",
-    "source": "LinkedIn",
-    "found_at": "2026-11-16T21:48:35.332310"
-  },
-  {
-    "title": "Data Science Intern (Python, Statistics, Machine Learning)",
-    "company": "MediNex Workforce",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4490621862",
-    "source": "LinkedIn",
-    "found_at": "2026-11-16T21:47:58.220390"
   }
 ]
