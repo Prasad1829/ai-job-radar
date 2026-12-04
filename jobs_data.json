@@ -1,5 +1,50 @@
 [
   {
+    "title": "Machine Learning",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4498507337",
+    "source": "LinkedIn",
+    "found_at": "2026-12-04T09:33:25.682287"
+  },
+  {
+    "title": "Junior AI/ML Engineer",
+    "company": "Shivaay Soft",
+    "location": "Surat, Gujarat, India",
+    "experience": "0-1 Years",
+    "url": "https://www.linkedin.com/jobs/view/4495780304",
+    "source": "LinkedIn",
+    "found_at": "2026-12-04T09:33:25.682086"
+  },
+  {
+    "title": "Image Annotation Specialist",
+    "company": "syntraEdge Global",
+    "location": "TS, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=9eb65cd2d3aa72ba",
+    "source": "Indeed India",
+    "found_at": "2026-12-04T09:32:45.236584"
+  },
+  {
+    "title": "Business Development Associate",
+    "company": "BrightChamps Tech Private Limited",
+    "location": "KA, India",
+    "experience": "0-3 Years",
+    "url": "https://in.indeed.com/viewjob?jk=770a4e723efe23ea",
+    "source": "Indeed India",
+    "found_at": "2026-12-04T09:32:45.236022"
+  },
+  {
+    "title": "Data Science with GenAI Intern",
+    "company": "Wahy Lab Solutions",
+    "location": "KL, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=a7df5275ff0b7d23",
+    "source": "Indeed India",
+    "found_at": "2026-12-04T09:32:42.956119"
+  },
+  {
     "title": "Azure AI Engineer",
     "company": "CodeVyasa",
     "location": "Vadodara, Gujarat, India",
@@ -1753,50 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4490621862",
     "source": "LinkedIn",
     "found_at": "2026-11-16T21:47:58.220390"
-  },
-  {
-    "title": "Data Science Intern",
-    "company": "Talent to Job",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4490923195",
-    "source": "LinkedIn",
-    "found_at": "2026-11-16T21:47:16.870251"
-  },
-  {
-    "title": "Data Science Intern",
-    "company": "Dexter's Tech",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4490134150",
-    "source": "LinkedIn",
-    "found_at": "2026-11-16T21:47:16.869950"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Devryxa",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4490907740",
-    "source": "LinkedIn",
-    "found_at": "2026-11-16T21:47:16.869145"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Dexter's Tech",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4490116851",
-    "source": "LinkedIn",
-    "found_at": "2026-11-16T21:47:16.868855"
-  },
-  {
-    "title": "AI/ML Engineer(GenAI)",
-    "company": "MAERSK",
-    "location": "KA, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=49d8ab4ffdbcf8ba",
-    "source": "Indeed India",
-    "found_at": "2026-11-16T21:46:44.306831"
   }
 ]
