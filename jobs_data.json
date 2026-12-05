@@ -4,6 +4,33 @@
     "company": "TalentConnect",
     "location": "India",
     "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4498888462",
+    "source": "LinkedIn",
+    "found_at": "2026-12-05T11:38:57.494098"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4497734224",
+    "source": "LinkedIn",
+    "found_at": "2026-12-05T11:38:57.493938"
+  },
+  {
+    "title": "Robotics Trainer",
+    "company": "Staark Robotics",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=3a9ce2f5941e7a45",
+    "source": "Indeed India",
+    "found_at": "2026-12-05T11:37:57.063672"
+  },
+  {
+    "title": "Machine Learning",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
     "url": "https://www.linkedin.com/jobs/view/4498568928",
     "source": "LinkedIn",
     "found_at": "2026-12-05T02:48:51.258303"
@@ -1771,32 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4490989883",
     "source": "LinkedIn",
     "found_at": "2026-11-17T07:08:33.499049"
-  },
-  {
-    "title": "Machine Learning Engineer aa",
-    "company": "Jobgether",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4490173975",
-    "source": "LinkedIn",
-    "found_at": "2026-11-17T07:08:33.498631"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Dexter's Tech",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4490172602",
-    "source": "LinkedIn",
-    "found_at": "2026-11-17T07:08:33.498358"
-  },
-  {
-    "title": "Associate ML Engineer",
-    "company": "HuntingCube",
-    "location": "Itanagar, Arunachal Pradesh, India",
-    "experience": "0-3 Years",
-    "url": "https://www.linkedin.com/jobs/view/4490401513",
-    "source": "LinkedIn",
-    "found_at": "2026-11-17T07:08:33.498308"
   }
 ]
