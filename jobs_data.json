@@ -1,5 +1,32 @@
 [
   {
+    "title": "AI Engineer",
+    "company": "AccioJob - Hiring Drives",
+    "location": "Gurugram, Haryana, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4495792514",
+    "source": "LinkedIn",
+    "found_at": "2026-12-05T20:04:23.990590"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4497766065",
+    "source": "LinkedIn",
+    "found_at": "2026-12-05T20:04:23.990340"
+  },
+  {
+    "title": "Fresher AI Engineer",
+    "company": "Grhombus Technologies",
+    "location": "Warangal, Hyderabad, Nizamabad, India",
+    "experience": "0-2 Years",
+    "url": "https://www.naukri.com/job-listings-fresher-ai-engineer-grhombus-technologies-warangal-hyderabad-nizamabad-0-to-2-years-041226504524",
+    "source": "Naukri",
+    "found_at": "2026-12-05T20:03:46.425054"
+  },
+  {
     "title": "Machine Learning",
     "company": "TalentConnect",
     "location": "India",
@@ -1771,32 +1798,5 @@
     "url": "https://www.naukri.com/job-listings-junior-generative-ai-engineer-sone-india-group-of-industries-bengaluru-bengaluru-0-to-2-years-171126934004",
     "source": "Naukri",
     "found_at": "2026-11-17T18:17:33.573989"
-  },
-  {
-    "title": "Junior Generative AI Engineer",
-    "company": "Evnek",
-    "location": "Bengaluru, Bengaluru, India",
-    "experience": "0-2 Years",
-    "url": "https://www.naukri.com/job-listings-junior-generative-ai-engineer-evnek-bengaluru-bengaluru-0-to-2-years-171126934034",
-    "source": "Naukri",
-    "found_at": "2026-11-17T18:17:33.573933"
-  },
-  {
-    "title": "Data Science / AI trainer",
-    "company": "Eminent Edu Skills",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=ef098506435b4738",
-    "source": "Indeed India",
-    "found_at": "2026-11-17T18:17:23.906487"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Devryxa",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4490989883",
-    "source": "LinkedIn",
-    "found_at": "2026-11-17T07:08:33.499049"
   }
 ]
