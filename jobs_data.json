@@ -1,5 +1,14 @@
 [
   {
+    "title": "Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4498005378",
+    "source": "LinkedIn",
+    "found_at": "2026-12-07T02:20:49.682989"
+  },
+  {
     "title": "AI/ML Engineer",
     "company": "Zeno HR",
     "location": "India",
@@ -1789,14 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4491578276",
     "source": "LinkedIn",
     "found_at": "2026-11-17T18:18:04.734535"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Talent to Job",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4491565678",
-    "source": "LinkedIn",
-    "found_at": "2026-11-17T18:18:04.733692"
   }
 ]
