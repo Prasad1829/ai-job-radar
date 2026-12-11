@@ -1,5 +1,50 @@
 [
   {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4499779995",
+    "source": "LinkedIn",
+    "found_at": "2026-12-11T05:32:20.809161"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Job",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4501093611",
+    "source": "LinkedIn",
+    "found_at": "2026-12-11T05:32:20.808949"
+  },
+  {
+    "title": "AI Engineer -C/C++",
+    "company": "F&F Consulting Services",
+    "location": "Nagpur, India",
+    "experience": "0-2 Years",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-c-c-f-f-consulting-services-nagpur-0-to-2-years-101226936759",
+    "source": "Naukri",
+    "found_at": "2026-12-11T05:31:52.209011"
+  },
+  {
+    "title": "Data Science / AI trainer",
+    "company": "Eminent Edu Skills",
+    "location": "KL, India",
+    "experience": "0-1 Years",
+    "url": "https://in.indeed.com/viewjob?jk=31552b8ad37d5442",
+    "source": "Indeed India",
+    "found_at": "2026-12-11T05:31:39.905566"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Solitaire Infosystems",
+    "location": "PB, India",
+    "experience": "0-1 Years",
+    "url": "https://in.indeed.com/viewjob?jk=e98c4d426ef82f1b",
+    "source": "Indeed India",
+    "found_at": "2026-12-11T05:31:39.905384"
+  },
+  {
     "title": "Robotics and STEM Trainer",
     "company": "RAGE CAPZ TECH SOLUTIONS",
     "location": "KL, India",
@@ -1753,50 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4492790982",
     "source": "LinkedIn",
     "found_at": "2026-11-20T11:03:29.605377"
-  },
-  {
-    "title": "AI Engineer \u2013 LLMs for Code, Chip Design & Cybersecurity",
-    "company": "OWL",
-    "location": "Kolkata, West Bengal, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4491692742",
-    "source": "LinkedIn",
-    "found_at": "2026-11-20T11:03:29.605158"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "TerraTern",
-    "location": "Bengaluru, Karnataka, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4492543971",
-    "source": "LinkedIn",
-    "found_at": "2026-11-20T11:03:29.604866"
-  },
-  {
-    "title": "Junior Python Developer",
-    "company": "TISSA Technology",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=3e981b9fa82c5daa",
-    "source": "Indeed India",
-    "found_at": "2026-11-20T11:02:54.615425"
-  },
-  {
-    "title": "Sales Executive \u2013 AI Events & Hackathon Passes",
-    "company": "AICNI",
-    "location": "KL, India",
-    "experience": "0-2 Years",
-    "url": "https://in.indeed.com/viewjob?jk=deab4bb527e7339c",
-    "source": "Indeed India",
-    "found_at": "2026-11-20T11:02:50.217640"
-  },
-  {
-    "title": "IoT & AI Trainer for Schools",
-    "company": "DMI \u2013 ST.EUGENE UNIVERSITY, ZAMBIA",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=f1f3abbcaa7ea029",
-    "source": "Indeed India",
-    "found_at": "2026-11-20T11:02:47.878785"
   }
 ]
