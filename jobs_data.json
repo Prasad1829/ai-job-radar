@@ -1,5 +1,23 @@
 [
   {
+    "title": "Robotics Trainer",
+    "company": "Shree STEM Academy",
+    "location": "MH, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=89a3e77e30099f8e",
+    "source": "Indeed India",
+    "found_at": "2026-12-13T05:51:58.940587"
+  },
+  {
+    "title": "AI & Python QA Intern",
+    "company": "Newvision Softcom & Consultancy Pvt. Ltd",
+    "location": "MH, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=8933489693bd85af",
+    "source": "Indeed India",
+    "found_at": "2026-12-13T05:51:56.446725"
+  },
+  {
     "title": "Junior Python Developer",
     "company": "PriceSenz",
     "location": "Kochi, Kerala, India",
@@ -1780,23 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4493328400",
     "source": "LinkedIn",
     "found_at": "2026-11-22T10:54:08.376223"
-  },
-  {
-    "title": "Data Science Intern",
-    "company": "Talent to Job",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4493338179",
-    "source": "LinkedIn",
-    "found_at": "2026-11-22T10:54:08.376060"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4493168016",
-    "source": "LinkedIn",
-    "found_at": "2026-11-22T10:54:08.375884"
   }
 ]
