@@ -1,5 +1,68 @@
 [
   {
+    "title": "ML & AI Engineer II",
+    "company": "HERE Technologies",
+    "location": "Mumbai Metropolitan Region",
+    "experience": "0-2 Years",
+    "url": "https://www.linkedin.com/jobs/view/4501936908",
+    "source": "LinkedIn",
+    "found_at": "2026-12-14T13:07:37.642086"
+  },
+  {
+    "title": "Generative AI Developer",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4501955778",
+    "source": "LinkedIn",
+    "found_at": "2026-12-14T13:07:23.601841"
+  },
+  {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4501960663",
+    "source": "LinkedIn",
+    "found_at": "2026-12-14T13:07:23.601161"
+  },
+  {
+    "title": "ML Engineer",
+    "company": "Roboclick",
+    "location": "Hyderabad, India",
+    "experience": "0-2 Years",
+    "url": "https://www.naukri.com/job-listings-ml-engineer-roboclick-infotech-pvt-ltd-hyderabad-0-to-2-years-141226501005",
+    "source": "Naukri",
+    "found_at": "2026-12-14T13:07:03.479418"
+  },
+  {
+    "title": "Walk-in || Data Engineer - Fresher 2026 Passed out",
+    "company": "Matrimony com",
+    "location": "Chennai, India",
+    "experience": "0 Years",
+    "url": "https://www.naukri.com/job-listings-data-engineer-fresher-2026-passed-out-matrimony-com-chennai-0-to-0-years-141226023154",
+    "source": "Naukri",
+    "found_at": "2026-12-14T13:07:00.780005"
+  },
+  {
+    "title": "Faculty Member",
+    "company": "da Vinci International Institute of Design",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=c19021cbf9b2cf23",
+    "source": "Indeed India",
+    "found_at": "2026-12-14T13:06:36.658321"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Solitaire Infosystems",
+    "location": "PB, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=7758211f49667302",
+    "source": "Indeed India",
+    "found_at": "2026-12-14T13:06:34.269407"
+  },
+  {
     "title": "Python Developer",
     "company": "AeroAegis",
     "location": "Bengaluru, Karnataka, India",
@@ -1735,68 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4493703999",
     "source": "LinkedIn",
     "found_at": "2026-11-23T11:59:28.008502"
-  },
-  {
-    "title": "Generative AI Engineer",
-    "company": "Helloverify",
-    "location": "Noida, Uttar Pradesh, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4492372789",
-    "source": "LinkedIn",
-    "found_at": "2026-11-23T11:59:28.008350"
-  },
-  {
-    "title": "Eng, Artificial Intelligence",
-    "company": "KLA",
-    "location": "Chennai, Tamil Nadu, India",
-    "experience": "0 Years",
-    "url": "https://www.linkedin.com/jobs/view/4492383974",
-    "source": "LinkedIn",
-    "found_at": "2026-11-23T11:59:28.008114"
-  },
-  {
-    "title": "Python Developer Fresher",
-    "company": "Shashwath Solution",
-    "location": "Noida, India",
-    "experience": "Fresher",
-    "url": "https://www.naukri.com/job-listings-python-developer-fresher-shashwath-solution-noida-3-to-4-years-231126915347",
-    "source": "Naukri",
-    "found_at": "2026-11-23T11:59:05.634242"
-  },
-  {
-    "title": "Deep Learning Mentor",
-    "company": "PurpleLane",
-    "location": "AP, India",
-    "experience": "0-3 Years",
-    "url": "https://in.indeed.com/viewjob?jk=6e63b44749d7eb0d",
-    "source": "Indeed India",
-    "found_at": "2026-11-23T11:58:30.838842"
-  },
-  {
-    "title": "GenAI with Mern Stack Mentor",
-    "company": "PurpleLane",
-    "location": "AP, India",
-    "experience": "0-3 Years",
-    "url": "https://in.indeed.com/viewjob?jk=7303aa2b051389b7",
-    "source": "Indeed India",
-    "found_at": "2026-11-23T11:58:30.838779"
-  },
-  {
-    "title": "Freelancer Computer Trainer",
-    "company": "Slog Solutions Private Limited",
-    "location": "UL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=b2f5d4762815682d",
-    "source": "Indeed India",
-    "found_at": "2026-11-23T11:58:28.345490"
-  },
-  {
-    "title": "AI/ML Engineer",
-    "company": "Gayatri Enterprises",
-    "location": "TN, India",
-    "experience": "0 Years",
-    "url": "https://in.indeed.com/viewjob?jk=aa09caa42e801269",
-    "source": "Indeed India",
-    "found_at": "2026-11-23T11:58:25.927897"
   }
 ]
