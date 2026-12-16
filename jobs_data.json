@@ -1,5 +1,68 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4501870535",
+    "source": "LinkedIn",
+    "found_at": "2026-12-16T05:42:43.560526"
+  },
+  {
+    "title": "Associate - GenAI Engineer",
+    "company": "Jobgether",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4501418411",
+    "source": "LinkedIn",
+    "found_at": "2026-12-16T05:42:30.896912"
+  },
+  {
+    "title": "Business Development & Sales Intern",
+    "company": "Nova AI Code Studio",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=db3e55eb84d5f01c",
+    "source": "Indeed India",
+    "found_at": "2026-12-16T05:42:08.598553"
+  },
+  {
+    "title": "Digital Marketing & SEO Intern",
+    "company": "Nova AI Code Studio",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=ce29e5896e42ddc1",
+    "source": "Indeed India",
+    "found_at": "2026-12-16T05:42:08.598306"
+  },
+  {
+    "title": "AI Automation Engineer (Freshers)",
+    "company": "Uniflyn Soft",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=e993bf9ce413868f",
+    "source": "Indeed India",
+    "found_at": "2026-12-16T05:42:08.597640"
+  },
+  {
+    "title": "DATA SCIENTIST",
+    "company": "Hero Moto Corp",
+    "location": "HR, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=e793ea65fb072460",
+    "source": "Indeed India",
+    "found_at": "2026-12-16T05:42:06.270193"
+  },
+  {
+    "title": "Prompt Engineer Trainee",
+    "company": "Inexoft Technologies Pvt Ltd",
+    "location": "KL, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=c900732f77a3b9f9",
+    "source": "Indeed India",
+    "found_at": "2026-12-16T05:42:06.269923"
+  },
+  {
     "title": "Generative AI Engineer",
     "company": "Data Eminence",
     "location": "India",
@@ -1735,68 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=96a062553c728a4e",
     "source": "Indeed India",
     "found_at": "2026-11-24T20:06:03.098966"
-  },
-  {
-    "title": "AI Operator / AI Tools Specialist / AI Assistant",
-    "company": "digibucket",
-    "location": "Remote, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=eae7ffabc53cfa15",
-    "source": "Indeed India",
-    "found_at": "2026-11-24T20:06:03.098134"
-  },
-  {
-    "title": "AI/ML Developer",
-    "company": "App Innovation Technologies",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=5ab7c9a36a534327",
-    "source": "Indeed India",
-    "found_at": "2026-11-24T20:06:00.723603"
-  },
-  {
-    "title": "Graduate Trainee \u2013 AI & ML Technologies",
-    "company": "CGI",
-    "location": "KA, India",
-    "experience": "0 Years",
-    "url": "https://in.indeed.com/viewjob?jk=a7d3fa54c29c6fe0",
-    "source": "Indeed India",
-    "found_at": "2026-11-24T20:06:00.723345"
-  },
-  {
-    "title": "Machine Learning Intern",
-    "company": "Talent to Job",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4493975645",
-    "source": "LinkedIn",
-    "found_at": "2026-11-24T09:00:31.000363"
-  },
-  {
-    "title": "Business Development Executive \u2013 Student Admissions & Sales",
-    "company": "Singularis Software Technologies",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=271accf30396d4c9",
-    "source": "Indeed India",
-    "found_at": "2026-11-24T08:59:50.561860"
-  },
-  {
-    "title": "Data Science & Artificial Intelligence Training",
-    "company": "RK Digital",
-    "location": "PB, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=b8826f682a25d3b0",
-    "source": "Indeed India",
-    "found_at": "2026-11-24T08:59:48.334393"
-  },
-  {
-    "title": "Python Developer",
-    "company": "Data Eminence",
-    "location": "India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4493703486",
-    "source": "LinkedIn",
-    "found_at": "2026-11-23T23:47:25.323029"
   }
 ]
