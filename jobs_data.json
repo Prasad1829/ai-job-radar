@@ -1,5 +1,95 @@
 [
   {
+    "title": "AI Engineer",
+    "company": "Scoutit",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4501894914",
+    "source": "LinkedIn",
+    "found_at": "2026-12-17T12:38:40.303846"
+  },
+  {
+    "title": "Generative AI Developer",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503487190",
+    "source": "LinkedIn",
+    "found_at": "2026-12-17T12:38:40.303508"
+  },
+  {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503485330",
+    "source": "LinkedIn",
+    "found_at": "2026-12-17T12:38:40.303116"
+  },
+  {
+    "title": "Artificial Intelligence Engineer",
+    "company": "Jayam Solutions",
+    "location": "Hyderabad(Moosapet), India",
+    "experience": "0-1 Years",
+    "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-jayam-solutions-hyderabad-0-to-1-years-171226033882",
+    "source": "Naukri",
+    "found_at": "2026-12-17T12:38:12.082947"
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "Coducer Technologies Private Limited",
+    "location": "KA, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=e9bd63e580b3c578",
+    "source": "Indeed India",
+    "found_at": "2026-12-17T12:38:07.371119"
+  },
+  {
+    "title": "AI Automation Intern",
+    "company": "Nova AI Code Studio",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=53f3dbff5bce83df",
+    "source": "Indeed India",
+    "found_at": "2026-12-17T12:38:02.972891"
+  },
+  {
+    "title": "Python AIML Intern",
+    "company": "Spatial alphabet",
+    "location": "TS, India",
+    "experience": "0-1 Years",
+    "url": "https://in.indeed.com/viewjob?jk=66b8ea762fc7de62",
+    "source": "Indeed India",
+    "found_at": "2026-12-17T12:38:00.707567"
+  },
+  {
+    "title": "Data Science Intern",
+    "company": "Moyo Innovations",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=be9ecfbb98f362ae",
+    "source": "Indeed India",
+    "found_at": "2026-12-17T12:38:00.707349"
+  },
+  {
+    "title": "AI & ML Intern",
+    "company": "TSk MARKETING MANAGEMENT",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=1f9db367900ecde3",
+    "source": "Indeed India",
+    "found_at": "2026-12-17T12:38:00.707255"
+  },
+  {
+    "title": "AI/ML Engineer",
+    "company": "AR Tech Solutions",
+    "location": "AP, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=f5fe8f77375a91bc",
+    "source": "Indeed India",
+    "found_at": "2026-12-17T12:38:00.707090"
+  },
+  {
     "title": "Junior Machine Learning Engineer",
     "company": "JobSPhere",
     "location": "India",
@@ -1708,95 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=c6d0d5903c7507ea",
     "source": "Indeed India",
     "found_at": "2026-11-26T12:01:47.021486"
-  },
-  {
-    "title": "Machine Learning",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4494675447",
-    "source": "LinkedIn",
-    "found_at": "2026-11-26T01:42:02.955122"
-  },
-  {
-    "title": "Data Science Intern",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4494608869",
-    "source": "LinkedIn",
-    "found_at": "2026-11-25T16:58:08.688611"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4494901453",
-    "source": "LinkedIn",
-    "found_at": "2026-11-25T16:58:08.688227"
-  },
-  {
-    "title": "Data Engineer",
-    "company": "Ignitho",
-    "location": "Chennai, India",
-    "experience": "0 Years",
-    "url": "https://www.naukri.com/job-listings-data-engineer-ignitho-chennai-0-to-0-years-251126028998",
-    "source": "Naukri",
-    "found_at": "2026-11-25T16:57:11.499606"
-  },
-  {
-    "title": "Hiring AI Engineers | Freshers Eligible | Work From Home",
-    "company": "GIST Management Solutions",
-    "location": "India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-hiring-ai-engineers-freshers-eligible-work-from-home-gist-management-solutions-bengaluru-0-to-1-years-251126014896",
-    "source": "Naukri",
-    "found_at": "2026-11-25T16:57:03.549114"
-  },
-  {
-    "title": "AI Engineer Python (Fresher)",
-    "company": "TechnoRUCS",
-    "location": "Tiruchirappalli, India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-ai-engineer-python-fresher-technorucs-tiruchirappalli-0-to-1-years-251126027687",
-    "source": "Naukri",
-    "found_at": "2026-11-25T16:57:03.548921"
-  },
-  {
-    "title": "Junior Python Developer / Computer Vision (Fresher)",
-    "company": "Itm Edutech Training",
-    "location": "Mumbai Suburban, Navi Mumbai, Mumbai (All Areas), India",
-    "experience": "Fresher",
-    "url": "https://www.naukri.com/job-listings-junior-python-developer-computer-vision-fresher-itm-edutech-training-mumbai-suburban-navi-mumbai-mumbai-all-areas-0-to-4-years-251126034169",
-    "source": "Naukri",
-    "found_at": "2026-11-25T16:57:03.548806"
-  },
-  {
-    "title": "Data Acquisition Associate",
-    "company": "3Wheels AI Private Limited",
-    "location": "UP, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=4bc5e408efe8a74e",
-    "source": "Indeed India",
-    "found_at": "2026-11-25T16:56:54.138263"
-  },
-  {
-    "title": "Data Acquisition Associate",
-    "company": "3wheels.ai",
-    "location": "UP, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=9655d593323a5156",
-    "source": "Indeed India",
-    "found_at": "2026-11-25T16:56:54.138054"
-  },
-  {
-    "title": "Computer Trainer",
-    "company": "Ainex tech lab & innovations Pvt ltd",
-    "location": "CT, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=16d656f7aa53bb3d",
-    "source": "Indeed India",
-    "found_at": "2026-11-25T16:56:54.137743"
   }
 ]
