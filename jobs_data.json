@@ -1,5 +1,23 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "SciTech Patent Art Services Private Limited",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4502003161",
+    "source": "LinkedIn",
+    "found_at": "2026-12-17T19:36:20.746377"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Techmicra Data Systems Llp",
+    "location": "Ahmedabad(Prahlad Nagar), India",
+    "experience": "0-3 Years",
+    "url": "https://www.naukri.com/job-listings-data-engineer-techmicra-data-systems-llp-ahmedabad-0-to-3-years-171226036812",
+    "source": "Naukri",
+    "found_at": "2026-12-17T19:36:07.037154"
+  },
+  {
     "title": "AI Engineer",
     "company": "Scoutit",
     "location": "Hyderabad, Telangana, India",
@@ -1780,23 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=371a680a9b88e1a6",
     "source": "Indeed India",
     "found_at": "2026-11-26T12:01:49.504116"
-  },
-  {
-    "title": "Data Science Developer Intern",
-    "company": "Sysbreeze Technologies",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=7567902ed8b74818",
-    "source": "Indeed India",
-    "found_at": "2026-11-26T12:01:47.021579"
-  },
-  {
-    "title": "Data Scientist Intern",
-    "company": "Wahy Lab Solutions",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=c6d0d5903c7507ea",
-    "source": "Indeed India",
-    "found_at": "2026-11-26T12:01:47.021486"
   }
 ]
