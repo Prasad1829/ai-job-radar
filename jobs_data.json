@@ -1,5 +1,14 @@
 [
   {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503415636",
+    "source": "LinkedIn",
+    "found_at": "2026-12-17T05:06:13.803906"
+  },
+  {
     "title": "Junior Data Scientist",
     "company": "JobSPhere",
     "location": "India",
@@ -1789,14 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=16d656f7aa53bb3d",
     "source": "Indeed India",
     "found_at": "2026-11-25T16:56:54.137743"
-  },
-  {
-    "title": "Internship - on AI for Viscom student",
-    "company": "Hybrid 360 art tech pvt ltd",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=6d27c3bf36048612",
-    "source": "Indeed India",
-    "found_at": "2026-11-25T16:56:54.137339"
   }
 ]
