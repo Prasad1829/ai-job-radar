@@ -1,6 +1,51 @@
 [
   {
     "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4502458090",
+    "source": "LinkedIn",
+    "found_at": "2026-12-18T00:18:36.138291"
+  },
+  {
+    "title": "Machine Learning Developer",
+    "company": "Data Eminence",
+    "location": "India",
+    "experience": "0-2 Years",
+    "url": "https://www.linkedin.com/jobs/view/4502431273",
+    "source": "LinkedIn",
+    "found_at": "2026-12-18T00:18:20.813412"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4502458089",
+    "source": "LinkedIn",
+    "found_at": "2026-12-18T00:18:20.813300"
+  },
+  {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503764617",
+    "source": "LinkedIn",
+    "found_at": "2026-12-18T00:18:20.813164"
+  },
+  {
+    "title": "Data Science Intern",
+    "company": "Moyo Innovations",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=90f457ef6b6b5230",
+    "source": "Indeed India",
+    "found_at": "2026-12-18T00:17:46.097043"
+  },
+  {
+    "title": "Junior Data Scientist",
     "company": "SciTech Patent Art Services Private Limited",
     "location": "Hyderabad, Telangana, India",
     "experience": "Fresher",
@@ -1753,50 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4493840295",
     "source": "LinkedIn",
     "found_at": "2026-11-26T23:34:09.684324"
-  },
-  {
-    "title": "TC-CS-CAOE-AI Data scientist",
-    "company": "EY",
-    "location": "KA, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=8e183b3fe036cda4",
-    "source": "Indeed India",
-    "found_at": "2026-11-26T23:33:36.874850"
-  },
-  {
-    "title": "Ai Trainer / Ai instructor",
-    "company": "Ainex tech lab & innovations Pvt ltd",
-    "location": "CT, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=16d656f7aa53bb3d",
-    "source": "Indeed India",
-    "found_at": "2026-11-26T23:33:30.244037"
-  },
-  {
-    "title": "Artificial Intelligence Engineer",
-    "company": "Lamipak",
-    "location": "New Delhi, Delhi, India",
-    "experience": "0-3 Years",
-    "url": "https://www.linkedin.com/jobs/view/4489556214",
-    "source": "LinkedIn",
-    "found_at": "2026-11-26T12:02:36.574400"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "IQVIA",
-    "location": "Kochi, Kerala, India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4495025162",
-    "source": "LinkedIn",
-    "found_at": "2026-11-26T12:02:36.574279"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "Havet AI Pvt. Ltd.",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=371a680a9b88e1a6",
-    "source": "Indeed India",
-    "found_at": "2026-11-26T12:01:49.504116"
   }
 ]
