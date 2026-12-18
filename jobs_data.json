@@ -1,5 +1,41 @@
 [
   {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503968022",
+    "source": "LinkedIn",
+    "found_at": "2026-12-18T09:16:46.775073"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Techmicra Data Systems",
+    "location": "Ahmedabad(Prahlad Nagar), India",
+    "experience": "0-3 Years",
+    "url": "https://www.naukri.com/job-listings-data-engineer-techmicra-data-systems-llp-ahmedabad-0-to-3-years-171226036812",
+    "source": "Naukri",
+    "found_at": "2026-12-18T09:16:33.224218"
+  },
+  {
+    "title": "Walk-In Drive: AI/ML Engineer",
+    "company": "Vidushi Infotech",
+    "location": "Pune, India",
+    "experience": "0-2 Years",
+    "url": "https://www.naukri.com/job-listings-walk-in-drive-ai-ml-engineer-vidushi-infotech-pune-0-to-2-years-181226011758",
+    "source": "Naukri",
+    "found_at": "2026-12-18T09:16:25.207710"
+  },
+  {
+    "title": "AI Technical Executive / AI Engineer",
+    "company": "Suncity Metals & Tubes Pvt. Ltd.",
+    "location": "RJ, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=977ec5d1e3cbf3d3",
+    "source": "Indeed India",
+    "found_at": "2026-12-18T09:16:15.710007"
+  },
+  {
     "title": "Junior Data Scientist",
     "company": "JobSPhere",
     "location": "India",
@@ -1762,41 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4495070587",
     "source": "LinkedIn",
     "found_at": "2026-11-27T07:25:22.749289"
-  },
-  {
-    "title": "Quantum AI \u2013 Equity Only (Founding Team Member)",
-    "company": "Allkenso",
-    "location": "Remote, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=edb522edffaa9f58",
-    "source": "Indeed India",
-    "found_at": "2026-11-27T07:24:42.968310"
-  },
-  {
-    "title": "Machine Learning",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4495525691",
-    "source": "LinkedIn",
-    "found_at": "2026-11-26T23:34:09.685509"
-  },
-  {
-    "title": "AI Engineer \u2013 P&B",
-    "company": "WSP in India",
-    "location": "Bengaluru, Karnataka, India",
-    "experience": "0-3 Years",
-    "url": "https://www.linkedin.com/jobs/view/4495027784",
-    "source": "LinkedIn",
-    "found_at": "2026-11-26T23:34:09.684934"
-  },
-  {
-    "title": "AI Engineer \u2013 Advisory",
-    "company": "WSP in India",
-    "location": "Bengaluru, Karnataka, India",
-    "experience": "0-3 Years",
-    "url": "https://www.linkedin.com/jobs/view/4493840295",
-    "source": "LinkedIn",
-    "found_at": "2026-11-26T23:34:09.684324"
   }
 ]
