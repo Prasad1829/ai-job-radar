@@ -1,5 +1,14 @@
 [
   {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503369974",
+    "source": "LinkedIn",
+    "found_at": "2026-12-19T23:50:33.473731"
+  },
+  {
     "title": "Machine Learning Researcher",
     "company": "Saturn Labs",
     "location": "Bengaluru, Karnataka, India",
@@ -1789,14 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4496727610",
     "source": "LinkedIn",
     "found_at": "2026-12-01T15:00:09.000514"
-  },
-  {
-    "title": "Agentic AI Engineer",
-    "company": "YourIT.Team",
-    "location": "India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-agentic-ai-engineer-yourit-team-chennai-0-to-1-years-011226017341",
-    "source": "Naukri",
-    "found_at": "2026-12-01T14:59:36.256516"
   }
 ]
