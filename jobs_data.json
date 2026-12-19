@@ -1,5 +1,59 @@
 [
   {
+    "title": "Generative AI Developer",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504349367",
+    "source": "LinkedIn",
+    "found_at": "2026-12-19T16:43:24.229820"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503374226",
+    "source": "LinkedIn",
+    "found_at": "2026-12-19T16:43:10.025312"
+  },
+  {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504351307",
+    "source": "LinkedIn",
+    "found_at": "2026-12-19T16:43:10.025081"
+  },
+  {
+    "title": "AI & ML Engineer (AIMLE) Freshers",
+    "company": "Interface Infosys",
+    "location": "Bengaluru, India",
+    "experience": "0-3 Years",
+    "url": "https://www.naukri.com/job-listings-ai-ml-engineer-aimle-freshers-interface-infosys-bengaluru-0-to-3-years-181226923227",
+    "source": "Naukri",
+    "found_at": "2026-12-19T16:42:33.352919"
+  },
+  {
+    "title": "AI Faculty",
+    "company": "Easy Courses",
+    "location": "KL, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=3c8991c89df1c857",
+    "source": "Indeed India",
+    "found_at": "2026-12-19T16:42:23.601248"
+  },
+  {
+    "title": "Admission Counselor",
+    "company": "Hanumant Technology Pvt. Ltd.",
+    "location": "UP, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=40ae36f58342c56e",
+    "source": "Indeed India",
+    "found_at": "2026-12-19T16:42:21.209074"
+  },
+  {
     "title": "AI Engineer",
     "company": "Scoutit",
     "location": "Hyderabad, Telangana, India",
@@ -1744,59 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=c5879dd9f3c6d77e",
     "source": "Indeed India",
     "found_at": "2026-12-01T14:59:28.700508"
-  },
-  {
-    "title": "Agentic AI engineer Intern",
-    "company": "Humancloud Technologies",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=e1f24b861ae9a634",
-    "source": "Indeed India",
-    "found_at": "2026-12-01T14:59:28.699972"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Shri Genesis",
-    "location": "RJ, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=665addc65e9bf591",
-    "source": "Indeed India",
-    "found_at": "2026-12-01T14:59:26.340533"
-  },
-  {
-    "title": "Data Science & Machine Learning",
-    "company": "BrainyBeam Infotech",
-    "location": "GJ, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=084e3421aaaa8c31",
-    "source": "Indeed India",
-    "found_at": "2026-12-01T14:59:26.340183"
-  },
-  {
-    "title": "AI Engineer - Fresher",
-    "company": "Identixweb",
-    "location": "GJ, India",
-    "experience": "0-1 Years",
-    "url": "https://in.indeed.com/viewjob?jk=1c7c33bc6f2d65b4",
-    "source": "Indeed India",
-    "found_at": "2026-12-01T14:59:26.339958"
-  },
-  {
-    "title": "Modeling & Simulation Machine Learning Engineer",
-    "company": "Procter & Gamble",
-    "location": "Hyderabad, Telangana, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4486669753",
-    "source": "LinkedIn",
-    "found_at": "2026-11-30T22:09:05.717199"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "RecruitBots AI",
-    "location": "Delhi, India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4495935135",
-    "source": "LinkedIn",
-    "found_at": "2026-11-30T22:08:36.730843"
   }
 ]
