@@ -1,5 +1,41 @@
 [
   {
+    "title": "Machine Learning Researcher",
+    "company": "Saturn Labs",
+    "location": "Bengaluru, Karnataka, India",
+    "experience": "0-3 Years",
+    "url": "https://www.linkedin.com/jobs/view/4502041349",
+    "source": "LinkedIn",
+    "found_at": "2026-12-19T20:59:55.738322"
+  },
+  {
+    "title": "Generative AI Developer",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504359841",
+    "source": "LinkedIn",
+    "found_at": "2026-12-19T20:59:55.736334"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504358821",
+    "source": "LinkedIn",
+    "found_at": "2026-12-19T20:59:55.735942"
+  },
+  {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504364639",
+    "source": "LinkedIn",
+    "found_at": "2026-12-19T20:59:55.735659"
+  },
+  {
     "title": "Generative AI Developer",
     "company": "TalentConnect",
     "location": "India",
@@ -1762,41 +1798,5 @@
     "url": "https://www.naukri.com/job-listings-agentic-ai-engineer-yourit-team-chennai-0-to-1-years-011226017341",
     "source": "Naukri",
     "found_at": "2026-12-01T14:59:36.256516"
-  },
-  {
-    "title": "Business Development Trainee",
-    "company": "XtraMindAI",
-    "location": "Remote, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=662ef7d4cc0b7f04",
-    "source": "Indeed India",
-    "found_at": "2026-12-01T14:59:28.701278"
-  },
-  {
-    "title": "Data Science / AI - Instructor and Developer",
-    "company": "ilife technologies",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=6ec142b041e3acef",
-    "source": "Indeed India",
-    "found_at": "2026-12-01T14:59:28.701101"
-  },
-  {
-    "title": "HR Intern",
-    "company": "66degrees",
-    "location": "MH, India",
-    "experience": "0-1 Years",
-    "url": "https://in.indeed.com/viewjob?jk=0b3e41af9f5fda44",
-    "source": "Indeed India",
-    "found_at": "2026-12-01T14:59:28.700797"
-  },
-  {
-    "title": "Quantum Intelligence \u2013 Equity Only (Founding Team Member)",
-    "company": "Allkenso",
-    "location": "Remote, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=c5879dd9f3c6d77e",
-    "source": "Indeed India",
-    "found_at": "2026-12-01T14:59:28.700508"
   }
 ]
