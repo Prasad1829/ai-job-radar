@@ -1,5 +1,59 @@
 [
   {
+    "title": "Associate AI Engineer",
+    "company": "Cornerstone OnDemand",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "0-2 Years",
+    "url": "https://www.linkedin.com/jobs/view/4504525750",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T21:16:29.033119"
+  },
+  {
+    "title": "Generative AI Developer",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504546034",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T21:16:29.032901"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504525914",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T21:16:13.115372"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503624403",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T21:15:57.903563"
+  },
+  {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504540253",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T21:15:57.903329"
+  },
+  {
+    "title": "Machine Learning Engineer (Fresher)",
+    "company": "Stage-X",
+    "location": "KA, India",
+    "experience": "0-1 Years",
+    "url": "https://in.indeed.com/viewjob?jk=2fd84db975aaa184",
+    "source": "Indeed India",
+    "found_at": "2026-12-20T21:15:22.613629"
+  },
+  {
     "title": "Junior Data Scientist",
     "company": "JobSPhere",
     "location": "India",
@@ -1744,59 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4495474035",
     "source": "LinkedIn",
     "found_at": "2026-12-03T17:06:44.753529"
-  },
-  {
-    "title": "Machine Learning",
-    "company": "TalentConnect",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4498203294",
-    "source": "LinkedIn",
-    "found_at": "2026-12-03T17:06:28.392822"
-  },
-  {
-    "title": "Data Science Intern",
-    "company": "TalentConnect",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4498200492",
-    "source": "LinkedIn",
-    "found_at": "2026-12-03T17:06:28.392565"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Data Eminence",
-    "location": "India",
-    "experience": "0-3 Years",
-    "url": "https://www.linkedin.com/jobs/view/4497186618",
-    "source": "LinkedIn",
-    "found_at": "2026-12-03T17:06:28.392005"
-  },
-  {
-    "title": "Python Developer - Fresher",
-    "company": "Shashwath Solution",
-    "location": "Noida, India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-python-developer-fresher-shashwath-solution-noida-0-to-1-years-031226931322",
-    "source": "Naukri",
-    "found_at": "2026-12-03T17:06:07.043732"
-  },
-  {
-    "title": "Python Developer Fresher",
-    "company": "Shashwath Solution",
-    "location": "Noida, India",
-    "experience": "Fresher",
-    "url": "https://www.naukri.com/job-listings-python-developer-fresher-shashwath-solution-noida-3-to-4-years-031226933200",
-    "source": "Naukri",
-    "found_at": "2026-12-03T17:06:07.043657"
-  },
-  {
-    "title": "Walk-in || AI/ML Engineer:Freshers & Experienced | Walk-In | Bangalore | Dec 10th",
-    "company": "Predictive Research Llp",
-    "location": "Siruguppa, Bengaluru, India",
-    "experience": "0-2 Years",
-    "url": "https://www.naukri.com/job-listings-ai-ml-engineer-freshers-experienced-walk-in-bangalore-dec-10th-predictive-research-llp-siruguppa-bengaluru-0-to-2-years-031226020183",
-    "source": "Naukri",
-    "found_at": "2026-12-03T17:05:53.506671"
   }
 ]
