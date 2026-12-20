@@ -1,5 +1,95 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503601718",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T17:01:09.638657"
+  },
+  {
+    "title": "AI Engineer",
+    "company": "Scoutit",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503389902",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T17:00:34.098829"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504508829",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T17:00:34.098547"
+  },
+  {
+    "title": "Generative AI Developer",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504511619",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T17:00:34.098300"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504507807",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T17:00:34.098050"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503614257",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T17:00:34.097778"
+  },
+  {
+    "title": "Data Analyst Training Program",
+    "company": "Groot Institute Of Technology",
+    "location": "PB, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=4f4f66c7fd0502b8",
+    "source": "Indeed India",
+    "found_at": "2026-12-20T16:59:56.454536"
+  },
+  {
+    "title": "Full Stack Training Program",
+    "company": "Groot Institute Of Technology",
+    "location": "PB, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=6d3d411705a0f50c",
+    "source": "Indeed India",
+    "found_at": "2026-12-20T16:59:56.454398"
+  },
+  {
+    "title": "Network Engineer",
+    "company": "Metrixworld edtech pvt. ltd.",
+    "location": "WB, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=e9cdf2b9664048e5",
+    "source": "Indeed India",
+    "found_at": "2026-12-20T16:59:54.235295"
+  },
+  {
+    "title": "Generative AI Data Specialist (AI Training & Data Operations)",
+    "company": "Innodata",
+    "location": "UP, India",
+    "experience": "0-3 Years",
+    "url": "https://in.indeed.com/viewjob?jk=331edbe8eeadf984",
+    "source": "Indeed India",
+    "found_at": "2026-12-20T16:59:54.235068"
+  },
+  {
     "title": "Generative AI Developer",
     "company": "TalentConnect",
     "location": "India",
@@ -1708,95 +1798,5 @@
     "url": "https://www.naukri.com/job-listings-ai-ml-engineer-freshers-experienced-walk-in-bangalore-dec-10th-predictive-research-llp-siruguppa-bengaluru-0-to-2-years-031226020183",
     "source": "Naukri",
     "found_at": "2026-12-03T17:05:53.506671"
-  },
-  {
-    "title": "Junior Python Developer",
-    "company": "Hyeongshin Automotive Industry",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=546656778956399f",
-    "source": "Indeed India",
-    "found_at": "2026-12-03T17:05:48.590183"
-  },
-  {
-    "title": "AI Engineer Trainee",
-    "company": "LevLox Tech Private Limited",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=5cbddacdc8d6d026",
-    "source": "Indeed India",
-    "found_at": "2026-12-03T17:05:44.065931"
-  },
-  {
-    "title": "Data Science Intern (Python, AI, ML, DL )",
-    "company": "Wahy Lab Solutions",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=f69d9608b1c485cd",
-    "source": "Indeed India",
-    "found_at": "2026-12-03T17:05:41.786176"
-  },
-  {
-    "title": "Data Science Associate",
-    "company": "Hanumant Technology Pvt. Ltd.",
-    "location": "UP, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=ec9a1ed3481bcec7",
-    "source": "Indeed India",
-    "found_at": "2026-12-03T17:05:41.786024"
-  },
-  {
-    "title": "Robotics Reinforcement Learning (RL) Engineer",
-    "company": "Bitstact infotech",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=bd61e4871440e494",
-    "source": "Indeed India",
-    "found_at": "2026-12-03T17:05:41.785797"
-  },
-  {
-    "title": "Computer Vision Engineer",
-    "company": "HuntingCube",
-    "location": "Chandigarh, Chandigarh, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4497032939",
-    "source": "LinkedIn",
-    "found_at": "2026-12-02T13:05:26.135283"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4496903755",
-    "source": "LinkedIn",
-    "found_at": "2026-12-02T13:04:43.772579"
-  },
-  {
-    "title": "Data Science Intern",
-    "company": "TalentConnect",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4497640620",
-    "source": "LinkedIn",
-    "found_at": "2026-12-02T13:04:43.772383"
-  },
-  {
-    "title": "Trainee Data Scientist",
-    "company": "Equifax",
-    "location": "Mumbai Metropolitan Region",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4496913562",
-    "source": "LinkedIn",
-    "found_at": "2026-12-02T13:04:43.772197"
-  },
-  {
-    "title": "Python & AI Trainer",
-    "company": "Ryan Code Labs",
-    "location": "Dehradun, Uttarakhand, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4496918393",
-    "source": "LinkedIn",
-    "found_at": "2026-12-02T13:04:14.914714"
   }
 ]
