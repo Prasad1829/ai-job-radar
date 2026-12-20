@@ -1,5 +1,14 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503390040",
+    "source": "LinkedIn",
+    "found_at": "2026-12-20T04:10:19.386736"
+  },
+  {
     "title": "Junior AI Engineer",
     "company": "JobSPhere",
     "location": "India",
@@ -1789,14 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4496339253",
     "source": "LinkedIn",
     "found_at": "2026-12-01T15:00:09.002651"
-  },
-  {
-    "title": "Machine Learning",
-    "company": "TalentConnect",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4496727610",
-    "source": "LinkedIn",
-    "found_at": "2026-12-01T15:00:09.000514"
   }
 ]
