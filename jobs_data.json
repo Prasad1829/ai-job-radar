@@ -1,5 +1,50 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503634590",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T04:42:03.622375"
+  },
+  {
+    "title": "Generative AI Developer",
+    "company": "TalentConnect",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504549649",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T04:41:29.313726"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504543751",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T04:41:29.313603"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503638451",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T04:41:29.313489"
+  },
+  {
+    "title": "Junior Machine Learning Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504546847",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T04:41:29.313361"
+  },
+  {
     "title": "Associate AI Engineer",
     "company": "Cornerstone OnDemand",
     "location": "Hyderabad, Telangana, India",
@@ -1753,50 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4498507337",
     "source": "LinkedIn",
     "found_at": "2026-12-04T09:33:25.682287"
-  },
-  {
-    "title": "Junior AI/ML Engineer",
-    "company": "Shivaay Soft",
-    "location": "Surat, Gujarat, India",
-    "experience": "0-1 Years",
-    "url": "https://www.linkedin.com/jobs/view/4495780304",
-    "source": "LinkedIn",
-    "found_at": "2026-12-04T09:33:25.682086"
-  },
-  {
-    "title": "Image Annotation Specialist",
-    "company": "syntraEdge Global",
-    "location": "TS, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=9eb65cd2d3aa72ba",
-    "source": "Indeed India",
-    "found_at": "2026-12-04T09:32:45.236584"
-  },
-  {
-    "title": "Business Development Associate",
-    "company": "BrightChamps Tech Private Limited",
-    "location": "KA, India",
-    "experience": "0-3 Years",
-    "url": "https://in.indeed.com/viewjob?jk=770a4e723efe23ea",
-    "source": "Indeed India",
-    "found_at": "2026-12-04T09:32:45.236022"
-  },
-  {
-    "title": "Data Science with GenAI Intern",
-    "company": "Wahy Lab Solutions",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=a7df5275ff0b7d23",
-    "source": "Indeed India",
-    "found_at": "2026-12-04T09:32:42.956119"
-  },
-  {
-    "title": "Azure AI Engineer",
-    "company": "CodeVyasa",
-    "location": "Vadodara, Gujarat, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4495474035",
-    "source": "LinkedIn",
-    "found_at": "2026-12-03T17:06:44.753529"
   }
 ]
