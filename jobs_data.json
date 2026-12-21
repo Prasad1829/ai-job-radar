@@ -1,5 +1,50 @@
 [
   {
+    "title": "AI Engineer",
+    "company": "Scoutit",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4503662052",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T22:26:48.591343"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504059834",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T22:26:48.590713"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504866880",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T22:26:48.590361"
+  },
+  {
+    "title": "AI Engineer \u2013 LLM Research & Engineering",
+    "company": "Brio Technologies",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "0-1 Years",
+    "url": "https://www.linkedin.com/jobs/view/4504566776",
+    "source": "LinkedIn",
+    "found_at": "2026-12-21T22:26:48.590222"
+  },
+  {
+    "title": "AI Developer / Computer Vision Intern",
+    "company": "RedPerimeter",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=c21f7efdf683973c",
+    "source": "Indeed India",
+    "found_at": "2026-12-21T22:25:52.463361"
+  },
+  {
     "title": "Junior Data Scientist",
     "company": "JobSPhere",
     "location": "India",
@@ -1753,50 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4497772821",
     "source": "LinkedIn",
     "found_at": "2026-12-06T20:02:43.031831"
-  },
-  {
-    "title": "Canva AI video Designer Internship",
-    "company": "Dataviv Media Network",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=971918c95ece2429",
-    "source": "Indeed India",
-    "found_at": "2026-12-06T11:32:10.721183"
-  },
-  {
-    "title": "AI Engineer Intern",
-    "company": "Cornixe Private Limited",
-    "location": "Remote, India",
-    "experience": "0-1 Years",
-    "url": "https://in.indeed.com/viewjob?jk=5a85260f333a6c62",
-    "source": "Indeed India",
-    "found_at": "2026-12-06T11:32:08.308842"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "AccioJob - Hiring Drives",
-    "location": "Gurugram, Haryana, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4495792514",
-    "source": "LinkedIn",
-    "found_at": "2026-12-05T20:04:23.990590"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4497766065",
-    "source": "LinkedIn",
-    "found_at": "2026-12-05T20:04:23.990340"
-  },
-  {
-    "title": "Fresher AI Engineer",
-    "company": "Grhombus Technologies",
-    "location": "Warangal, Hyderabad, Nizamabad, India",
-    "experience": "0-2 Years",
-    "url": "https://www.naukri.com/job-listings-fresher-ai-engineer-grhombus-technologies-warangal-hyderabad-nizamabad-0-to-2-years-041226504524",
-    "source": "Naukri",
-    "found_at": "2026-12-05T20:03:46.425054"
   }
 ]
