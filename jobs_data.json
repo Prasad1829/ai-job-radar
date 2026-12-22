@@ -1,5 +1,77 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504449738",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T13:51:36.064188"
+  },
+  {
+    "title": "Fresher AI Engineer(Python+AI)",
+    "company": "Info Origin Inc.",
+    "location": "Dehradun, Uttarakhand, India",
+    "experience": "0-1 Years",
+    "url": "https://www.linkedin.com/jobs/view/4505408184",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T13:51:36.063757"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505187366",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T13:51:36.063658"
+  },
+  {
+    "title": "Artificial Intelligence",
+    "company": "AJ Housing",
+    "location": "MH, India",
+    "experience": "0-2 Years",
+    "url": "https://in.indeed.com/viewjob?jk=fcfabc19c5e1bef8",
+    "source": "Indeed India",
+    "found_at": "2026-12-22T13:50:38.994125"
+  },
+  {
+    "title": "DevOps & Full Stack Developer",
+    "company": "Bargad",
+    "location": "MH, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=ddfb917e4abaf569",
+    "source": "Indeed India",
+    "found_at": "2026-12-22T13:50:36.671707"
+  },
+  {
+    "title": "Industrial Trainee",
+    "company": "Neuroml.ai",
+    "location": "PB, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=8f70d65da78795ae",
+    "source": "Indeed India",
+    "found_at": "2026-12-22T13:50:36.671244"
+  },
+  {
+    "title": "AI & ML Intern",
+    "company": "WEINTERN PRIVATE LIMITED",
+    "location": "MH, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=8637f9e84140d9a6",
+    "source": "Indeed India",
+    "found_at": "2026-12-22T13:50:36.671030"
+  },
+  {
+    "title": "Junior Machine Learning Engineer \u2013 Python, AI/ML & Data Science",
+    "company": "ITECHSERVICES",
+    "location": "Remote, India",
+    "experience": "0-1 Years",
+    "url": "https://in.indeed.com/viewjob?jk=c9cee7b0fcd5bd54",
+    "source": "Indeed India",
+    "found_at": "2026-12-22T13:50:36.670799"
+  },
+  {
     "title": "AI Engineer",
     "company": "Scoutit",
     "location": "Hyderabad, Telangana, India",
@@ -1726,77 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4496470931",
     "source": "LinkedIn",
     "found_at": "2026-12-08T04:04:50.385957"
-  },
-  {
-    "title": "Machine Learning Developer",
-    "company": "Data Eminence",
-    "location": "India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4497793797",
-    "source": "LinkedIn",
-    "found_at": "2026-12-07T12:53:01.969858"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "Teleradiology Solutions",
-    "location": "Bengaluru, Karnataka, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4498080203",
-    "source": "LinkedIn",
-    "found_at": "2026-12-07T12:53:01.969332"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "Arise TechGlobal",
-    "location": "Delhi, India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4498431972",
-    "source": "LinkedIn",
-    "found_at": "2026-12-07T12:53:01.968699"
-  },
-  {
-    "title": "Python Developer(Freshers) Chennai",
-    "company": "Tvm Infotech",
-    "location": "Chennai, India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-python-developer-freshers-chennai-tvm-infotech-chennai-0-to-1-years-210926026375",
-    "source": "Naukri",
-    "found_at": "2026-12-07T12:52:37.139868"
-  },
-  {
-    "title": "Business Development Associate",
-    "company": "BrightChamps Tech Private Limited",
-    "location": "KA, India",
-    "experience": "0-3 Years",
-    "url": "https://in.indeed.com/viewjob?jk=cb9d4d0fa238e6e9",
-    "source": "Indeed India",
-    "found_at": "2026-12-07T12:52:27.637873"
-  },
-  {
-    "title": "2026,2027 passed/passing students",
-    "company": "Kaizen Infinities Private limited",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=c1122377329fd8ca",
-    "source": "Indeed India",
-    "found_at": "2026-12-07T12:52:27.637720"
-  },
-  {
-    "title": "AI Video Creator Intern (Generative AI)",
-    "company": "SIMPLYFY TECHNOCRAFT PRIVATE LIMITED",
-    "location": "Remote, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=19bc66e0886f0e69",
-    "source": "Indeed India",
-    "found_at": "2026-12-07T12:52:27.637593"
-  },
-  {
-    "title": "Artificial Intelligence Intern",
-    "company": "social seller technologies",
-    "location": "CT, India",
-    "experience": "0-2 Years",
-    "url": "https://in.indeed.com/viewjob?jk=fca6e63ded4d3f1c",
-    "source": "Indeed India",
-    "found_at": "2026-12-07T12:52:27.637464"
   }
 ]
