@@ -1,5 +1,14 @@
 [
   {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505443730",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T20:43:59.011158"
+  },
+  {
     "title": "Junior Data Scientist",
     "company": "JobSPhere",
     "location": "India",
@@ -1789,14 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=68f878af786ead8f",
     "source": "Indeed India",
     "found_at": "2026-12-08T17:52:10.615703"
-  },
-  {
-    "title": "Machine Learning Intern | Entry-Level | Freshers Welcome",
-    "company": "MediNex Workforce",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4496470931",
-    "source": "LinkedIn",
-    "found_at": "2026-12-08T04:04:50.385957"
   }
 ]
