@@ -4,6 +4,51 @@
     "company": "Scoutit",
     "location": "Hyderabad, Telangana, India",
     "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504098422",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T05:58:22.204245"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504411294",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T05:58:22.204084"
+  },
+  {
+    "title": "AI/ML Engineer",
+    "company": "Hyntec",
+    "location": "India",
+    "experience": "0-2 Years",
+    "url": "https://www.linkedin.com/jobs/view/4503131847",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T05:58:22.203872"
+  },
+  {
+    "title": "Software Engineer- Computer Vision",
+    "company": "Stryker",
+    "location": "Bengaluru, Karnataka, India",
+    "experience": "0-1 Years",
+    "url": "https://www.linkedin.com/jobs/view/4504415679",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T05:58:22.203696"
+  },
+  {
+    "title": "Software Engineer-Computer Vision",
+    "company": "Stryker",
+    "location": "Bengaluru, Karnataka, India",
+    "experience": "0-1 Years",
+    "url": "https://www.linkedin.com/jobs/view/4504405946",
+    "source": "LinkedIn",
+    "found_at": "2026-12-22T05:58:22.203546"
+  },
+  {
+    "title": "AI Engineer",
+    "company": "Scoutit",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "Fresher",
     "url": "https://www.linkedin.com/jobs/view/4503662052",
     "source": "LinkedIn",
     "found_at": "2026-12-21T22:26:48.591343"
@@ -1753,50 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=fca6e63ded4d3f1c",
     "source": "Indeed India",
     "found_at": "2026-12-07T12:52:27.637464"
-  },
-  {
-    "title": "Artificial Intelligence Engineer",
-    "company": "social seller technologies",
-    "location": "CT, India",
-    "experience": "0-2 Years",
-    "url": "https://in.indeed.com/viewjob?jk=48762e22ae3dc8b6",
-    "source": "Indeed India",
-    "found_at": "2026-12-07T12:52:27.637375"
-  },
-  {
-    "title": "Technical Software Freelance Trainer-Kothamanagalam",
-    "company": "DeltaQ Solutions",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=2b7b315e50cb1337",
-    "source": "Indeed India",
-    "found_at": "2026-12-07T12:52:25.433780"
-  },
-  {
-    "title": "Data Science Internship",
-    "company": "Appletlogic",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=5aaa187de157ed6d",
-    "source": "Indeed India",
-    "found_at": "2026-12-07T12:52:25.433547"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4498005378",
-    "source": "LinkedIn",
-    "found_at": "2026-12-07T02:20:49.682989"
-  },
-  {
-    "title": "AI/ML Engineer",
-    "company": "Zeno HR",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4497772821",
-    "source": "LinkedIn",
-    "found_at": "2026-12-06T20:02:43.031831"
   }
 ]
