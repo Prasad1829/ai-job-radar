@@ -1,5 +1,23 @@
 [
   {
+    "title": "AI/ML Engineer 3",
+    "company": "KLA",
+    "location": "Chennai, Tamil Nadu, India",
+    "experience": "0 Years",
+    "url": "https://www.linkedin.com/jobs/view/4503836150",
+    "source": "LinkedIn",
+    "found_at": "2026-12-23T18:49:31.839765"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504904902",
+    "source": "LinkedIn",
+    "found_at": "2026-12-23T18:49:14.723685"
+  },
+  {
     "title": "AI Engineer",
     "company": "Scoutit",
     "location": "Hyderabad, Telangana, India",
@@ -1780,23 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=105aa86f145b2aeb",
     "source": "Indeed India",
     "found_at": "2026-12-09T20:14:07.131915"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "Nebula",
-    "location": "Remote, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=ee038ab8a54f91a7",
-    "source": "Indeed India",
-    "found_at": "2026-12-09T20:14:07.131688"
-  },
-  {
-    "title": "Data Science Internship",
-    "company": "EVOLVE ROBOTICS LLP",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=c5349acde746660b",
-    "source": "Indeed India",
-    "found_at": "2026-12-09T20:14:07.131299"
   }
 ]
