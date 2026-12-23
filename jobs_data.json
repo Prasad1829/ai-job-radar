@@ -1,5 +1,59 @@
 [
   {
+    "title": "AI Engineer",
+    "company": "Scoutit",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504640745",
+    "source": "LinkedIn",
+    "found_at": "2026-12-23T09:41:40.042730"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504660450",
+    "source": "LinkedIn",
+    "found_at": "2026-12-23T09:41:40.042606"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505699828",
+    "source": "LinkedIn",
+    "found_at": "2026-12-23T09:41:40.042442"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504650922",
+    "source": "LinkedIn",
+    "found_at": "2026-12-23T09:41:40.042306"
+  },
+  {
+    "title": "Data Science Developer Intern",
+    "company": "Sysbreeze Technologies",
+    "location": "KL, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=7267f2338c82e47c",
+    "source": "Indeed India",
+    "found_at": "2026-12-23T09:40:58.508245"
+  },
+  {
+    "title": "AI/ML Intern",
+    "company": "ES EthicSecur SofTec Private Limited",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=dd9401993c54f0f5",
+    "source": "Indeed India",
+    "found_at": "2026-12-23T09:40:58.508169"
+  },
+  {
     "title": "AI Engineer \u2013 LLM Research & Engineering",
     "company": "Brio Technologies",
     "location": "Hyderabad, Telangana, India",
@@ -1744,59 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=c5349acde746660b",
     "source": "Indeed India",
     "found_at": "2026-12-09T20:14:07.131299"
-  },
-  {
-    "title": "AI & MACHINE LEARNING \u2013 INDUSTRIAL TRAINING PROGRAM",
-    "company": "RK Digital",
-    "location": "PB, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=dd546ef29b005046",
-    "source": "Indeed India",
-    "found_at": "2026-12-09T20:14:07.131153"
-  },
-  {
-    "title": "Trainee: AI Engineer",
-    "company": "Baker Hughes",
-    "location": "Pune/Pimpri-Chinchwad Area",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4500011384",
-    "source": "LinkedIn",
-    "found_at": "2026-12-08T17:53:14.009580"
-  },
-  {
-    "title": "FBS AI Engineer, Assoc",
-    "company": "Capgemini",
-    "location": "Hyderabad, Telangana, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4497434915",
-    "source": "LinkedIn",
-    "found_at": "2026-12-08T17:52:59.682784"
-  },
-  {
-    "title": "Walk-in For Python Developer - Fresher",
-    "company": "Infyjob Technology Services",
-    "location": "Chennai(Saidapet), India",
-    "experience": "0 Years",
-    "url": "https://www.naukri.com/job-listings-walk-in-for-python-developer-fresher-infyjob-technology-services-chennai-0-to-0-years-081226058237",
-    "source": "Naukri",
-    "found_at": "2026-12-08T17:52:31.650914"
-  },
-  {
-    "title": "Data Engineer (Snowflake & Databricks)",
-    "company": "Talakunchi Networks",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=33a88b5f9c796244",
-    "source": "Indeed India",
-    "found_at": "2026-12-08T17:52:17.572602"
-  },
-  {
-    "title": "Technical Software Freelance Trainer-Angamaly",
-    "company": "DeltaQ Solutions",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=37a9944ffbfbd523",
-    "source": "Indeed India",
-    "found_at": "2026-12-08T17:52:10.616013"
   }
 ]
