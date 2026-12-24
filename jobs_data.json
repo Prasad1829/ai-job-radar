@@ -1,5 +1,32 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505215299",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T18:28:17.903811"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506194573",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T18:28:17.903589"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505209579",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T18:28:17.903348"
+  },
+  {
     "title": "AI Engineer",
     "company": "Scoutit",
     "location": "Hyderabad, Telangana, India",
@@ -1771,32 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=985802836939c907",
     "source": "Indeed India",
     "found_at": "2026-12-11T23:00:43.233428"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4499779995",
-    "source": "LinkedIn",
-    "found_at": "2026-12-11T05:32:20.809161"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "Talent to Job",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4501093611",
-    "source": "LinkedIn",
-    "found_at": "2026-12-11T05:32:20.808949"
-  },
-  {
-    "title": "AI Engineer -C/C++",
-    "company": "F&F Consulting Services",
-    "location": "Nagpur, India",
-    "experience": "0-2 Years",
-    "url": "https://www.naukri.com/job-listings-ai-engineer-c-c-f-f-consulting-services-nagpur-0-to-2-years-101226936759",
-    "source": "Naukri",
-    "found_at": "2026-12-11T05:31:52.209011"
   }
 ]
