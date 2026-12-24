@@ -1,5 +1,32 @@
 [
   {
+    "title": "Data Analyst",
+    "company": "Leadtech Management Consulting Private Limited",
+    "location": "Gurugram, Haryana, India",
+    "experience": "0-1 Years",
+    "url": "https://www.linkedin.com/jobs/view/4504682181",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T01:15:33.979932"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504917372",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T01:14:58.976090"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505975911",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T01:14:58.975754"
+  },
+  {
     "title": "AI/ML Engineer 3",
     "company": "KLA",
     "location": "Chennai, Tamil Nadu, India",
@@ -1771,32 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4499320012",
     "source": "LinkedIn",
     "found_at": "2026-12-09T20:14:51.574798"
-  },
-  {
-    "title": "Data Engineer",
-    "company": "Alponent Digital Solutions Pvt.Ltd.",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=a47fdc0a604e59d1",
-    "source": "Indeed India",
-    "found_at": "2026-12-09T20:14:07.132378"
-  },
-  {
-    "title": "Computer Vision Intern",
-    "company": "Greenbotz Platform Pvt Ltd",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=12915acd8e32447f",
-    "source": "Indeed India",
-    "found_at": "2026-12-09T20:14:07.132188"
-  },
-  {
-    "title": "AI Trainer",
-    "company": "Cadd Centre",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=105aa86f145b2aeb",
-    "source": "Indeed India",
-    "found_at": "2026-12-09T20:14:07.131915"
   }
 ]
