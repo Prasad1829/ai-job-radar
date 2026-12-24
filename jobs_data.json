@@ -1,5 +1,59 @@
 [
   {
+    "title": "AI Engineer",
+    "company": "Scoutit",
+    "location": "Hyderabad, Telangana, India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504968649",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T09:57:50.329216"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504972688",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T09:57:50.329084"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506143723",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T09:57:50.328894"
+  },
+  {
+    "title": "Junior Applied AI Engineer",
+    "company": "InstaVision Inc",
+    "location": "Bengaluru, Karnataka, India",
+    "experience": "0-3 Years",
+    "url": "https://www.linkedin.com/jobs/view/4504955907",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T09:57:50.328771"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4504980440",
+    "source": "LinkedIn",
+    "found_at": "2026-12-24T09:57:50.328643"
+  },
+  {
+    "title": "AI/ML Intern - Computer Vision & AI Camera Systems",
+    "company": "TexaWave innovation private limted.",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=2b0cfd354497f1af",
+    "source": "Indeed India",
+    "found_at": "2026-12-24T09:56:53.053928"
+  },
+  {
     "title": "Data Analyst",
     "company": "Leadtech Management Consulting Private Limited",
     "location": "Gurugram, Haryana, India",
@@ -1744,59 +1798,5 @@
     "url": "https://www.naukri.com/job-listings-ai-engineer-c-c-f-f-consulting-services-nagpur-0-to-2-years-101226936759",
     "source": "Naukri",
     "found_at": "2026-12-11T05:31:52.209011"
-  },
-  {
-    "title": "Data Science / AI trainer",
-    "company": "Eminent Edu Skills",
-    "location": "KL, India",
-    "experience": "0-1 Years",
-    "url": "https://in.indeed.com/viewjob?jk=31552b8ad37d5442",
-    "source": "Indeed India",
-    "found_at": "2026-12-11T05:31:39.905566"
-  },
-  {
-    "title": "Python Developer",
-    "company": "Solitaire Infosystems",
-    "location": "PB, India",
-    "experience": "0-1 Years",
-    "url": "https://in.indeed.com/viewjob?jk=e98c4d426ef82f1b",
-    "source": "Indeed India",
-    "found_at": "2026-12-11T05:31:39.905384"
-  },
-  {
-    "title": "Robotics and STEM Trainer",
-    "company": "RAGE CAPZ TECH SOLUTIONS",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=dd63101493670056",
-    "source": "Indeed India",
-    "found_at": "2026-12-10T09:16:06.205418"
-  },
-  {
-    "title": "Trainee \u2013 Computer Vision Engineer",
-    "company": "Kitron India",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=d6a0291ad4bcc16e",
-    "source": "Indeed India",
-    "found_at": "2026-12-10T09:16:03.887656"
-  },
-  {
-    "title": "AI Solutions Analyst/ AI Engineer",
-    "company": "Zamp",
-    "location": "Bengaluru, Karnataka, India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4426218663",
-    "source": "LinkedIn",
-    "found_at": "2026-12-09T20:15:06.745975"
-  },
-  {
-    "title": "Artificial Intelligence Engineer",
-    "company": "VeStaff",
-    "location": "India",
-    "experience": "0-1 Years",
-    "url": "https://www.linkedin.com/jobs/view/4499320012",
-    "source": "LinkedIn",
-    "found_at": "2026-12-09T20:14:51.574798"
   }
 ]
