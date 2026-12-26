@@ -1,5 +1,77 @@
 [
   {
+    "title": "Machine Learning Engineer",
+    "company": "Xander Continental LLP",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505290553",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T17:30:38.059909"
+  },
+  {
+    "title": "Data Science Intern \u2013 Python, Machine Learning & Predictive Analytics",
+    "company": "College KakshA",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505289828",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T17:30:22.873374"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505280967",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T17:29:53.555426"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506391682",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T17:29:53.554944"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505502039",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T17:29:53.554651"
+  },
+  {
+    "title": "System Engineer",
+    "company": "BAS Consulting Service",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=3982f392dcc46ec6",
+    "source": "Indeed India",
+    "found_at": "2026-12-26T17:28:58.830467"
+  },
+  {
+    "title": "Fresher and Experience",
+    "company": "Val Vals Info Tech",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=062a8789d041bbd5",
+    "source": "Indeed India",
+    "found_at": "2026-12-26T17:28:58.830159"
+  },
+  {
+    "title": "AI / Machine Learning Engineer",
+    "company": "BAS Consulting Service",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=da77cc6436351f84",
+    "source": "Indeed India",
+    "found_at": "2026-12-26T17:28:58.829629"
+  },
+  {
     "title": "Junior Data Scientist",
     "company": "JobSPhere",
     "location": "India",
@@ -1726,77 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=89a3e77e30099f8e",
     "source": "Indeed India",
     "found_at": "2026-12-13T05:51:58.940587"
-  },
-  {
-    "title": "AI & Python QA Intern",
-    "company": "Newvision Softcom & Consultancy Pvt. Ltd",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=8933489693bd85af",
-    "source": "Indeed India",
-    "found_at": "2026-12-13T05:51:56.446725"
-  },
-  {
-    "title": "Junior Python Developer",
-    "company": "PriceSenz",
-    "location": "Kochi, Kerala, India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4500521141",
-    "source": "LinkedIn",
-    "found_at": "2026-12-12T14:05:42.447694"
-  },
-  {
-    "title": "Agentic AI & Data Engineer",
-    "company": "OptiSol Business Solutions Pvt Ltd",
-    "location": "TN, India",
-    "experience": "0-3 Years",
-    "url": "https://in.indeed.com/viewjob?jk=8ccfd89b7002cce9",
-    "source": "Indeed India",
-    "found_at": "2026-12-12T14:05:05.668483"
-  },
-  {
-    "title": "Artificial Intelligence Engineer",
-    "company": "Aldab AI learning institute",
-    "location": "UP, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=317389e7a0bb39c8",
-    "source": "Indeed India",
-    "found_at": "2026-12-12T14:05:01.071494"
-  },
-  {
-    "title": "AI QA Intern",
-    "company": "Newvision Softcom & Consultancy Pvt. Ltd",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=61eb370c25568a99",
-    "source": "Indeed India",
-    "found_at": "2026-12-12T14:04:58.673039"
-  },
-  {
-    "title": "AI Developer",
-    "company": "FATCAT WEALTHY",
-    "location": "TN, India",
-    "experience": "0-2 Years",
-    "url": "https://in.indeed.com/viewjob?jk=4864026582c6eab9",
-    "source": "Indeed India",
-    "found_at": "2026-12-12T14:04:58.672136"
-  },
-  {
-    "title": "AI Developer",
-    "company": "aivida",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=bf14ed4bfca9dddb",
-    "source": "Indeed India",
-    "found_at": "2026-12-12T14:04:58.672029"
-  },
-  {
-    "title": "Junior Data Scientist",
-    "company": "Hanumant Technology Pvt. Ltd.",
-    "location": "UP, India",
-    "experience": "0-2 Years",
-    "url": "https://in.indeed.com/viewjob?jk=433f2b0b80573f5d",
-    "source": "Indeed India",
-    "found_at": "2026-12-12T14:04:58.671581"
   }
 ]
