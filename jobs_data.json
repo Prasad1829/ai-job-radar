@@ -1,5 +1,41 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505287246",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T09:32:53.923198"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506388512",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T09:32:53.922908"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505271890",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T09:32:53.922699"
+  },
+  {
+    "title": "AI Trainee (Artificial Intelligence & Automation)",
+    "company": "Bodycare International Ltd",
+    "location": "DL, India",
+    "experience": "0-1 Years",
+    "url": "https://in.indeed.com/viewjob?jk=a4d6564e814b3ef2",
+    "source": "Indeed India",
+    "found_at": "2026-12-26T09:32:03.489815"
+  },
+  {
     "title": "Analyst AI Engineer - Gurgaon - GO/JC/5275/2026",
     "company": "Golden Opportunities",
     "location": "Gurugram, Haryana, India",
@@ -1762,41 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=433f2b0b80573f5d",
     "source": "Indeed India",
     "found_at": "2026-12-12T14:04:58.671581"
-  },
-  {
-    "title": "AI/ML Engineer",
-    "company": "Data Eminence",
-    "location": "India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4499356928",
-    "source": "LinkedIn",
-    "found_at": "2026-12-11T23:01:24.941838"
-  },
-  {
-    "title": "AI Engineer (Fresher)",
-    "company": "MilegiJob.com",
-    "location": "Itanagar, Arunachal Pradesh, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4501329552",
-    "source": "LinkedIn",
-    "found_at": "2026-12-11T23:01:24.940571"
-  },
-  {
-    "title": "Junior AI/ML Engineer",
-    "company": "StatusNeo",
-    "location": "India",
-    "experience": "0-1 Years",
-    "url": "https://www.linkedin.com/jobs/view/4500114661",
-    "source": "LinkedIn",
-    "found_at": "2026-12-11T23:01:24.940419"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4500164949",
-    "source": "LinkedIn",
-    "found_at": "2026-12-11T23:01:24.940176"
   }
 ]
