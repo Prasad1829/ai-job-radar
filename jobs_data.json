@@ -1,5 +1,32 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505509139",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T21:31:57.917278"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506618520",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T21:31:57.917036"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505500498",
+    "source": "LinkedIn",
+    "found_at": "2026-12-26T21:31:57.916857"
+  },
+  {
     "title": "Machine Learning Engineer",
     "company": "Xander Continental LLP",
     "location": "India",
@@ -1771,32 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4500932240",
     "source": "LinkedIn",
     "found_at": "2026-12-13T21:04:53.079675"
-  },
-  {
-    "title": "AI, ML & Data Analytics Trainer",
-    "company": "SwordNex Technologies Private Limited",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=b7f0b7f6422f06fc",
-    "source": "Indeed India",
-    "found_at": "2026-12-13T21:04:11.450852"
-  },
-  {
-    "title": "AI/ML Training",
-    "company": "Groot Institute Of Technology",
-    "location": "PB, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=ea13f087ac6e76a1",
-    "source": "Indeed India",
-    "found_at": "2026-12-13T21:04:11.449972"
-  },
-  {
-    "title": "Robotics Trainer",
-    "company": "Shree STEM Academy",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=89a3e77e30099f8e",
-    "source": "Indeed India",
-    "found_at": "2026-12-13T05:51:58.940587"
   }
 ]
