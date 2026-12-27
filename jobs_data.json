@@ -1,5 +1,32 @@
 [
   {
+    "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
+    "company": "College KakshA",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505511982",
+    "source": "LinkedIn",
+    "found_at": "2026-12-27T19:30:01.297152"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506654537",
+    "source": "LinkedIn",
+    "found_at": "2026-12-27T19:29:47.534720"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505531472",
+    "source": "LinkedIn",
+    "found_at": "2026-12-27T19:29:47.534357"
+  },
+  {
     "title": "Data Engineers (Fresher)",
     "company": "Blumetra Solutions",
     "location": "Hyderabad, Telangana, India",
@@ -1771,32 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=4521a7c1e6dd8976",
     "source": "Indeed India",
     "found_at": "2026-12-15T11:53:25.359679"
-  },
-  {
-    "title": "ML & AI Engineer II",
-    "company": "HERE Technologies",
-    "location": "Mumbai Metropolitan Region",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4501936908",
-    "source": "LinkedIn",
-    "found_at": "2026-12-14T13:07:37.642086"
-  },
-  {
-    "title": "Generative AI Developer",
-    "company": "TalentConnect",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4501955778",
-    "source": "LinkedIn",
-    "found_at": "2026-12-14T13:07:23.601841"
-  },
-  {
-    "title": "Junior Machine Learning Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4501960663",
-    "source": "LinkedIn",
-    "found_at": "2026-12-14T13:07:23.601161"
   }
 ]
