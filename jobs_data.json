@@ -1,5 +1,50 @@
 [
   {
+    "title": "Data Science Intern",
+    "company": "ThinkNovaa",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505528280",
+    "source": "LinkedIn",
+    "found_at": "2026-12-28T00:46:24.494876"
+  },
+  {
+    "title": "Machine Learning Intern",
+    "company": "ThinkNovaa Pvt. Ltd.",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505520499",
+    "source": "LinkedIn",
+    "found_at": "2026-12-28T00:45:43.341198"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Xander Continental LLP",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505518466",
+    "source": "LinkedIn",
+    "found_at": "2026-12-28T00:45:43.340914"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505526689",
+    "source": "LinkedIn",
+    "found_at": "2026-12-28T00:45:43.338710"
+  },
+  {
+    "title": "Full-Stack Developer / AI Developer Intern",
+    "company": "Palnova AI Ltd.",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=464c9179d1d7621d",
+    "source": "Indeed India",
+    "found_at": "2026-12-28T00:45:05.004208"
+  },
+  {
     "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
     "company": "College KakshA",
     "location": "India",
@@ -1753,50 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=a3e1e3c72d1ca131",
     "source": "Indeed India",
     "found_at": "2026-12-15T11:53:32.101386"
-  },
-  {
-    "title": "Python Developer Intern",
-    "company": "Vintage Solution",
-    "location": "MH, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=55c493387da078c8",
-    "source": "Indeed India",
-    "found_at": "2026-12-15T11:53:27.699236"
-  },
-  {
-    "title": "Intern",
-    "company": "Bloom Electronics Private Limited",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=b4236cb7dfa80ffd",
-    "source": "Indeed India",
-    "found_at": "2026-12-15T11:53:27.698765"
-  },
-  {
-    "title": "AI Developer",
-    "company": "Book N Fly",
-    "location": "GJ, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=c976c283a249fb2e",
-    "source": "Indeed India",
-    "found_at": "2026-12-15T11:53:27.698069"
-  },
-  {
-    "title": "Data Science Internship",
-    "company": "Appletlogic",
-    "location": "KL, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=bc9674fb6c0309fa",
-    "source": "Indeed India",
-    "found_at": "2026-12-15T11:53:25.360073"
-  },
-  {
-    "title": "AI & ML Intern",
-    "company": "WEINTERN PRIVATE LIMITED",
-    "location": "Remote, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=4521a7c1e6dd8976",
-    "source": "Indeed India",
-    "found_at": "2026-12-15T11:53:25.359679"
   }
 ]
