@@ -1,5 +1,23 @@
 [
   {
+    "title": "Admission Counsellor",
+    "company": "Evolve Robotics LLP",
+    "location": "KL, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=d2a63735a703a8d5",
+    "source": "Indeed India",
+    "found_at": "2026-12-28T22:07:57.355964"
+  },
+  {
+    "title": "Artificial Intelligence Intern",
+    "company": "ZEN ENTERTAINMENT",
+    "location": "MH, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=b222d2608df0c2e7",
+    "source": "Indeed India",
+    "found_at": "2026-12-28T22:07:57.355263"
+  },
+  {
     "title": "Artificial Intelligence (AI) Intern",
     "company": "Fully Promoted India",
     "location": "Greater Chennai Area",
@@ -1780,23 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=f365762b165a1da7",
     "source": "Indeed India",
     "found_at": "2026-12-16T16:51:21.266624"
-  },
-  {
-    "title": "Junior Data Scientist",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4501870535",
-    "source": "LinkedIn",
-    "found_at": "2026-12-16T05:42:43.560526"
-  },
-  {
-    "title": "Associate - GenAI Engineer",
-    "company": "Jobgether",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4501418411",
-    "source": "LinkedIn",
-    "found_at": "2026-12-16T05:42:30.896912"
   }
 ]
