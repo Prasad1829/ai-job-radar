@@ -1,5 +1,32 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505897509",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T23:14:59.022366"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4507042387",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T23:14:59.021665"
+  },
+  {
+    "title": "AI Executive / AI Business Analyst",
+    "company": "CREATIVE COMMUNICATION",
+    "location": "UP, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=55eeeb1ba4822f92",
+    "source": "Indeed India",
+    "found_at": "2026-12-29T23:14:24.844674"
+  },
+  {
     "title": "Junior AI Engineer",
     "company": "JobSPhere",
     "location": "India",
@@ -1771,32 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4502003161",
     "source": "LinkedIn",
     "found_at": "2026-12-17T19:36:20.746377"
-  },
-  {
-    "title": "Data Engineer",
-    "company": "Techmicra Data Systems Llp",
-    "location": "Ahmedabad(Prahlad Nagar), India",
-    "experience": "0-3 Years",
-    "url": "https://www.naukri.com/job-listings-data-engineer-techmicra-data-systems-llp-ahmedabad-0-to-3-years-171226036812",
-    "source": "Naukri",
-    "found_at": "2026-12-17T19:36:07.037154"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "Scoutit",
-    "location": "Hyderabad, Telangana, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4501894914",
-    "source": "LinkedIn",
-    "found_at": "2026-12-17T12:38:40.303846"
-  },
-  {
-    "title": "Generative AI Developer",
-    "company": "TalentConnect",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4503487190",
-    "source": "LinkedIn",
-    "found_at": "2026-12-17T12:38:40.303508"
   }
 ]
