@@ -1,5 +1,68 @@
 [
   {
+    "title": "Artificial Intelligence Engineer",
+    "company": "Collegedunia",
+    "location": "Gurugram, Haryana, India",
+    "experience": "0-2 Years",
+    "url": "https://www.linkedin.com/jobs/view/4505003525",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T06:26:03.973962"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Xander Continental LLP",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505830807",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T06:26:03.973250"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "SigmaValue",
+    "location": "Pune/Pimpri-Chinchwad Area",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505045912",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T06:26:03.973083"
+  },
+  {
+    "title": "MLOps Engineer",
+    "company": "Data Eminence",
+    "location": "India",
+    "experience": "0-2 Years",
+    "url": "https://www.linkedin.com/jobs/view/4505822859",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T06:26:03.972899"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505837273",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T06:26:03.972784"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4507005165",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T06:26:03.972576"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4505832567",
+    "source": "LinkedIn",
+    "found_at": "2026-12-29T06:26:03.972445"
+  },
+  {
     "title": "Admission Counsellor",
     "company": "Evolve Robotics LLP",
     "location": "KL, India",
@@ -1735,68 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4503415636",
     "source": "LinkedIn",
     "found_at": "2026-12-17T05:06:13.803906"
-  },
-  {
-    "title": "Junior Data Scientist",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4502130044",
-    "source": "LinkedIn",
-    "found_at": "2026-12-16T16:52:18.776442"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4502122433",
-    "source": "LinkedIn",
-    "found_at": "2026-12-16T16:52:00.937440"
-  },
-  {
-    "title": "Python Developer - PET (Freshers)",
-    "company": "Regami Solutions",
-    "location": "Chennai, India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-python-developer-pet-freshers-regami-solutions-chennai-0-to-1-years-161226019449",
-    "source": "Naukri",
-    "found_at": "2026-12-16T16:51:33.771177"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "Ecordon Solutions",
-    "location": "Noida, Sector 63, India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-ai-engineer-ecordon-solutions-noida-sector-63-0-to-1-years-161226919810",
-    "source": "Naukri",
-    "found_at": "2026-12-16T16:51:33.770991"
-  },
-  {
-    "title": "Python Developer",
-    "company": "E Software Solutions",
-    "location": "HR, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=ce68eb9f68e44c35",
-    "source": "Indeed India",
-    "found_at": "2026-12-16T16:51:28.456433"
-  },
-  {
-    "title": "INTERNSHIP OPPORTUNITY \u2013 PYTHON WITH AI ENGINEERING",
-    "company": "TES DB ACADEMY",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=63e5a56380e7f453",
-    "source": "Indeed India",
-    "found_at": "2026-12-16T16:51:21.266960"
-  },
-  {
-    "title": "AI/ML Developer intern",
-    "company": "Beleaf Technologies",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=f365762b165a1da7",
-    "source": "Indeed India",
-    "found_at": "2026-12-16T16:51:21.266624"
   }
 ]
