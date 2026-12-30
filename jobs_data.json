@@ -4,6 +4,24 @@
     "company": "JobSPhere",
     "location": "India",
     "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506297017",
+    "source": "LinkedIn",
+    "found_at": "2026-12-30T05:31:52.016277"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4507322974",
+    "source": "LinkedIn",
+    "found_at": "2026-12-30T05:31:52.016094"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
     "url": "https://www.linkedin.com/jobs/view/4505897509",
     "source": "LinkedIn",
     "found_at": "2026-12-29T23:14:59.022366"
@@ -1780,23 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4503764617",
     "source": "LinkedIn",
     "found_at": "2026-12-18T00:18:20.813164"
-  },
-  {
-    "title": "Data Science Intern",
-    "company": "Moyo Innovations",
-    "location": "TN, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=90f457ef6b6b5230",
-    "source": "Indeed India",
-    "found_at": "2026-12-18T00:17:46.097043"
-  },
-  {
-    "title": "Junior Data Scientist",
-    "company": "SciTech Patent Art Services Private Limited",
-    "location": "Hyderabad, Telangana, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4502003161",
-    "source": "LinkedIn",
-    "found_at": "2026-12-17T19:36:20.746377"
   }
 ]
