@@ -4,6 +4,69 @@
     "company": "JobSPhere",
     "location": "India",
     "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506520486",
+    "source": "LinkedIn",
+    "found_at": "2026-12-30T13:52:12.936509"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506525482",
+    "source": "LinkedIn",
+    "found_at": "2026-12-30T13:52:12.936131"
+  },
+  {
+    "title": "AI Engineer Fresher",
+    "company": "Prolifics Corporation",
+    "location": "Shillong, India",
+    "experience": "0-1 Years",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-fresher-prolifics-corporation-shillong-0-to-1-years-301226011051",
+    "source": "Naukri",
+    "found_at": "2026-12-30T13:51:13.746611"
+  },
+  {
+    "title": "AI Research & Innovation Associate",
+    "company": "MBA Fakhro Investment Ltd",
+    "location": "Remote, India",
+    "experience": "0-3 Years",
+    "url": "https://in.indeed.com/viewjob?jk=971c9fd87e2cd805",
+    "source": "Indeed India",
+    "found_at": "2026-12-30T13:51:04.185660"
+  },
+  {
+    "title": "R&D Intern",
+    "company": "ACSASS IT",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=2e0185080387332d",
+    "source": "Indeed India",
+    "found_at": "2026-12-30T13:51:04.185161"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Hanumant Technology Pvt. Ltd.",
+    "location": "UP, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=84efde68ae9c5647",
+    "source": "Indeed India",
+    "found_at": "2026-12-30T13:51:01.787348"
+  },
+  {
+    "title": "Artificial Intelligence and Machine Learning Intern",
+    "company": "IAT technologies",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=ecfb89ecba4926a0",
+    "source": "Indeed India",
+    "found_at": "2026-12-30T13:51:01.787012"
+  },
+  {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
     "url": "https://www.linkedin.com/jobs/view/4506297017",
     "source": "LinkedIn",
     "found_at": "2026-12-30T05:31:52.016277"
@@ -1735,68 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4503968022",
     "source": "LinkedIn",
     "found_at": "2026-12-18T09:16:46.775073"
-  },
-  {
-    "title": "Data Engineer",
-    "company": "Techmicra Data Systems",
-    "location": "Ahmedabad(Prahlad Nagar), India",
-    "experience": "0-3 Years",
-    "url": "https://www.naukri.com/job-listings-data-engineer-techmicra-data-systems-llp-ahmedabad-0-to-3-years-171226036812",
-    "source": "Naukri",
-    "found_at": "2026-12-18T09:16:33.224218"
-  },
-  {
-    "title": "Walk-In Drive: AI/ML Engineer",
-    "company": "Vidushi Infotech",
-    "location": "Pune, India",
-    "experience": "0-2 Years",
-    "url": "https://www.naukri.com/job-listings-walk-in-drive-ai-ml-engineer-vidushi-infotech-pune-0-to-2-years-181226011758",
-    "source": "Naukri",
-    "found_at": "2026-12-18T09:16:25.207710"
-  },
-  {
-    "title": "AI Technical Executive / AI Engineer",
-    "company": "Suncity Metals & Tubes Pvt. Ltd.",
-    "location": "RJ, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=977ec5d1e3cbf3d3",
-    "source": "Indeed India",
-    "found_at": "2026-12-18T09:16:15.710007"
-  },
-  {
-    "title": "Junior Data Scientist",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4502458090",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T00:18:36.138291"
-  },
-  {
-    "title": "Machine Learning Developer",
-    "company": "Data Eminence",
-    "location": "India",
-    "experience": "0-2 Years",
-    "url": "https://www.linkedin.com/jobs/view/4502431273",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T00:18:20.813412"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4502458089",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T00:18:20.813300"
-  },
-  {
-    "title": "Junior Machine Learning Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4503764617",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T00:18:20.813164"
   }
 ]
