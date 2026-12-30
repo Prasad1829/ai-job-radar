@@ -1,5 +1,14 @@
 [
   {
+    "title": "Legal intern",
+    "company": "Adeptiv AI PVT LTD",
+    "location": "PB, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=34d88943f50cad70",
+    "source": "Indeed India",
+    "found_at": "2026-12-30T21:07:05.252938"
+  },
+  {
     "title": "Junior Data Scientist",
     "company": "JobSPhere",
     "location": "India",
@@ -1789,14 +1798,5 @@
     "url": "https://in.indeed.com/viewjob?jk=651709fbb7426c0c",
     "source": "Indeed India",
     "found_at": "2026-12-18T17:30:06.003330"
-  },
-  {
-    "title": "Junior Machine Learning Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4503968022",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T09:16:46.775073"
   }
 ]
