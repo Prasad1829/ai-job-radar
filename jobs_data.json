@@ -4,6 +4,42 @@
     "company": "Talent to Opportunity",
     "location": "India",
     "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4507583665",
+    "source": "LinkedIn",
+    "found_at": "2026-12-31T14:04:10.948839"
+  },
+  {
+    "title": "Python Intern",
+    "company": "BTRAC",
+    "location": "KL, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=fd4ba5e60c8af029",
+    "source": "Indeed India",
+    "found_at": "2026-12-31T14:03:18.924891"
+  },
+  {
+    "title": "AI Teacher/Mentor for CBSE School",
+    "company": "PARAMITA SCHOOLS",
+    "location": "TS, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=2c64eb63c51c3ea6",
+    "source": "Indeed India",
+    "found_at": "2026-12-31T14:03:14.497839"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Constelli",
+    "location": "TS, India",
+    "experience": "0-2 Years",
+    "url": "https://in.indeed.com/viewjob?jk=f6e204ebd6e57965",
+    "source": "Indeed India",
+    "found_at": "2026-12-31T14:03:12.202190"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
     "url": "https://www.linkedin.com/jobs/view/4507565093",
     "source": "LinkedIn",
     "found_at": "2026-12-31T05:34:30.444214"
@@ -1762,41 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4502927471",
     "source": "LinkedIn",
     "found_at": "2026-12-18T17:30:39.985503"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "PayPal",
-    "location": "Bengaluru, Karnataka, India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4504116987",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T17:30:39.985160"
-  },
-  {
-    "title": "AI & ML Engineer (AIMLE) Freshers",
-    "company": "Interface Infosys",
-    "location": "Chennai, India",
-    "experience": "0-3 Years",
-    "url": "https://www.naukri.com/job-listings-ai-ml-engineer-aimle-freshers-interface-infosys-chennai-0-to-3-years-181226923229",
-    "source": "Naukri",
-    "found_at": "2026-12-18T17:30:17.862535"
-  },
-  {
-    "title": "AI Engineer - Fresher",
-    "company": "Tvm Infotech",
-    "location": "Chennai(Pallikaranai), India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-ai-engineer-fresher-tvm-infotech-chennai-0-to-1-years-181226026500",
-    "source": "Naukri",
-    "found_at": "2026-12-18T17:30:17.862470"
-  },
-  {
-    "title": "Data Engineer",
-    "company": "Sengar Consultancy",
-    "location": "Noida(Sector 62), India",
-    "experience": "0-1 Years",
-    "url": "https://www.naukri.com/job-listings-data-engineer-sengar-consultancy-noida-0-to-1-years-181226028760",
-    "source": "Naukri",
-    "found_at": "2026-12-18T17:30:17.862289"
   }
 ]
