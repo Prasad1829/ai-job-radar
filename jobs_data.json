@@ -1,5 +1,32 @@
 [
   {
+    "title": "Junior AI Engineer",
+    "company": "Talent to Opportunity",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4507565093",
+    "source": "LinkedIn",
+    "found_at": "2026-12-31T05:34:30.444214"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506595227",
+    "source": "LinkedIn",
+    "found_at": "2026-12-31T05:34:30.444080"
+  },
+  {
+    "title": "AI and Robotics Intern  - AI Computer Vision and Intelligent Automatio",
+    "company": "Socius Innovative Global Brains",
+    "location": "Thiruvananthapuram(Technopark Campus), India",
+    "experience": "Fresher",
+    "url": "https://www.naukri.com/job-listings-ai-and-robotics-intern-ai-computer-vision-and-intelligent-automatio-socius-innovative-global-brains-thiruvananthapuram-0-to-1-years-311226006623",
+    "source": "Naukri",
+    "found_at": "2026-12-31T05:33:12.154928"
+  },
+  {
     "title": "Legal intern",
     "company": "Adeptiv AI PVT LTD",
     "location": "PB, India",
@@ -1771,32 +1798,5 @@
     "url": "https://www.naukri.com/job-listings-data-engineer-sengar-consultancy-noida-0-to-1-years-181226028760",
     "source": "Naukri",
     "found_at": "2026-12-18T17:30:17.862289"
-  },
-  {
-    "title": "AI/ML Intern",
-    "company": "Jaipur Rental",
-    "location": "RJ, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=c93bf0b060b33a86",
-    "source": "Indeed India",
-    "found_at": "2026-12-18T17:30:06.003777"
-  },
-  {
-    "title": "AI/ML Intern",
-    "company": "AI Worksforce Intelligence Pvt. Ltd.",
-    "location": "RJ, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=9f2a1bebdce235c4",
-    "source": "Indeed India",
-    "found_at": "2026-12-18T17:30:06.003565"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Hanumant Technology Pvt. Ltd.",
-    "location": "UP, India",
-    "experience": "Fresher",
-    "url": "https://in.indeed.com/viewjob?jk=651709fbb7426c0c",
-    "source": "Indeed India",
-    "found_at": "2026-12-18T17:30:06.003330"
   }
 ]
