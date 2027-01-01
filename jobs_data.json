@@ -1,5 +1,41 @@
 [
   {
+    "title": "Data Science Intern",
+    "company": "ThinkNovaa",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506774861",
+    "source": "LinkedIn",
+    "found_at": "2027-01-01T14:43:27.593575"
+  },
+  {
+    "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
+    "company": "College KakshA",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506781340",
+    "source": "LinkedIn",
+    "found_at": "2027-01-01T14:43:27.593414"
+  },
+  {
+    "title": "Junior AI Engineer",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4506773609",
+    "source": "LinkedIn",
+    "found_at": "2027-01-01T14:43:27.593193"
+  },
+  {
+    "title": "Sales Executive \u2013 Immediate Hiring",
+    "company": "Billio AI Academy",
+    "location": "KL, India",
+    "experience": "0-2 Years",
+    "url": "https://in.indeed.com/viewjob?jk=5c85847e3e217b4b",
+    "source": "Indeed India",
+    "found_at": "2027-01-01T14:41:58.064973"
+  },
+  {
     "title": "GPU Architecture & AI/ML Engineer | IIT or NIT Freshers | 0\u20133 Years",
     "company": "Qualcomm",
     "location": "Bengaluru, Karnataka, India",
@@ -1762,41 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4504150618",
     "source": "LinkedIn",
     "found_at": "2026-12-18T21:43:00.634219"
-  },
-  {
-    "title": "Generative AI Engineer",
-    "company": "ID8NXT",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4502178555",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T21:43:00.633630"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "Talent to Job",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4504156352",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T21:43:00.633324"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4502977674",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T21:43:00.633129"
-  },
-  {
-    "title": "Junior Machine Learning Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4504139985",
-    "source": "LinkedIn",
-    "found_at": "2026-12-18T21:43:00.632915"
   }
 ]
