@@ -1,5 +1,32 @@
 [
   {
+    "title": "Junior Data Scientist",
+    "company": "JobSPhere",
+    "location": "India",
+    "experience": "Fresher",
+    "url": "https://www.linkedin.com/jobs/view/4507135145",
+    "source": "LinkedIn",
+    "found_at": "2027-01-02T05:23:24.982783"
+  },
+  {
+    "title": "Data Science Trainer",
+    "company": "RLT EDZARO",
+    "location": "TN, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=2f11fe6bcd604aa1",
+    "source": "Indeed India",
+    "found_at": "2027-01-02T05:22:25.063184"
+  },
+  {
+    "title": "Artificial Intelligence and Machine Learning Intern",
+    "company": "Avexa Infotech Private Limited",
+    "location": "Remote, India",
+    "experience": "Fresher",
+    "url": "https://in.indeed.com/viewjob?jk=0eeb9e41a51c55f3",
+    "source": "Indeed India",
+    "found_at": "2027-01-02T05:22:25.062861"
+  },
+  {
     "title": ". Data Science Intern | Python | Machine Learning | Data Analytics",
     "company": "College KakshA",
     "location": "India",
@@ -1771,32 +1798,5 @@
     "url": "https://www.linkedin.com/jobs/view/4504340196",
     "source": "LinkedIn",
     "found_at": "2026-12-19T11:40:38.338329"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "Talent to Job",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4504351289",
-    "source": "LinkedIn",
-    "found_at": "2026-12-19T11:40:38.338000"
-  },
-  {
-    "title": "Junior AI Engineer",
-    "company": "JobSPhere",
-    "location": "India",
-    "experience": "Fresher",
-    "url": "https://www.linkedin.com/jobs/view/4503357420",
-    "source": "LinkedIn",
-    "found_at": "2026-12-19T11:40:38.337712"
-  },
-  {
-    "title": "Python Developer",
-    "company": "Solitaire Infosystems",
-    "location": "PB, India",
-    "experience": "0-1 Years",
-    "url": "https://in.indeed.com/viewjob?jk=9c8185ed9323ea77",
-    "source": "Indeed India",
-    "found_at": "2026-12-19T11:39:49.667840"
   }
 ]
